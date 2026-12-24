@@ -1,0 +1,179 @@
+{
+  "sources": [
+    {
+      "source_key": "geoBoundaries_gbOpen_IND_ADM2",
+      "n_features": 1,
+      "geom_type": "Polygon",
+      "original_crs": "EPSG:4326",
+      "is_valid_4326": true,
+      "validity_4326": "Valid Geometry",
+      "is_valid_32644": true,
+      "vertex_count": 2750,
+      "area_geodesic_wgs84_km2": 4370.685,
+      "area_epsg32644_km2": 4371.899,
+      "area_epsg6933_km2": 4370.684,
+      "utm44n_vs_geodesic_diff_pct": 0.02779,
+      "diff_from_4054_km2": 316.685,
+      "diff_from_4054_pct": 7.812,
+      "perimeter_epsg32644_km": 451.678,
+      "lon_min": 82.66873,
+      "lat_min": 25.63652,
+      "lon_max": 83.50999,
+      "lat_max": 26.42679,
+      "centroid_lon": 83.07971,
+      "centroid_lat": 26.04622,
+      "meta": {
+        "source_url": "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/IND/ADM2/geoBoundaries-IND-ADM2.geojson",
+        "boundarySource": "Pathways Data Pvt. Ltd., lgdirectory.gov.in",
+        "boundaryYearRepresented": "2021",
+        "boundaryCanonical": "District",
+        "boundaryLicense": "Open Data Commons Open Database License 1.0",
+        "releaseType": null,
+        "shapeID": "76128533B73925919155567",
+        "shapeName": "Azamgarh",
+        "sourceDataUpdateDate": "Thu Jan 19 07:31:04 2023"
+      }
+    },
+    {
+      "source_key": "OpenStreetMap_Nominatim_ODbL",
+      "n_features": 1,
+      "geom_type": "Polygon",
+      "original_crs": "EPSG:4326",
+      "is_valid_4326": true,
+      "validity_4326": "Valid Geometry",
+      "is_valid_32644": true,
+      "vertex_count": 6493,
+      "area_geodesic_wgs84_km2": 4214.801,
+      "area_epsg32644_km2": 4215.917,
+      "area_epsg6933_km2": 4214.801,
+      "utm44n_vs_geodesic_diff_pct": 0.02646,
+      "diff_from_4054_km2": 160.801,
+      "diff_from_4054_pct": 3.966,
+      "perimeter_epsg32644_km": 508.308,
+      "lon_min": 82.66486,
+      "lat_min": 25.63586,
+      "lon_max": 83.46829,
+      "lat_max": 26.41176,
+      "centroid_lon": 83.0673,
+      "centroid_lat": 26.0455,
+      "meta": {
+        "source_url": "https://nominatim.openstreetmap.org/search?q=Azamgarh+District,+Uttar+Pradesh,+India&format=geojson&polygon_geojson=1&limit=5&addressdetails=1",
+        "osm_type": "relation",
+        "osm_id": 1959868,
+        "display_name": "Azamgarh, Uttar Pradesh, India",
+        "addresstype": "state_district",
+        "boundaryLicense": "ODbL 1.0 (OpenStreetMap contributors)"
+      }
+    },
+    {
+      "source_key": "GADM_via_geohacker_india_district",
+      "n_features": 1,
+      "geom_type": "Polygon",
+      "original_crs": "EPSG:4326",
+      "is_valid_4326": true,
+      "validity_4326": "Valid Geometry",
+      "is_valid_32644": true,
+      "vertex_count": 796,
+      "area_geodesic_wgs84_km2": 3896.629,
+      "area_epsg32644_km2": 3897.555,
+      "area_epsg6933_km2": 3896.627,
+      "utm44n_vs_geodesic_diff_pct": 0.02375,
+      "diff_from_4054_km2": -157.371,
+      "diff_from_4054_pct": -3.882,
+      "perimeter_epsg32644_km": 483.64,
+      "lon_min": 82.65956,
+      "lat_min": 25.63897,
+      "lon_max": 83.49888,
+      "lat_max": 26.45354,
+      "centroid_lon": 83.0412,
+      "centroid_lat": 26.05524,
+      "meta": {
+        "source_url": "https://raw.githubusercontent.com/geohacker/india/master/district/india_district.geojson",
+        "matched_name": "Azamgarh",
+        "state_name": "Uttar Pradesh",
+        "note": "Legacy GADM-derived India district GeoJSON (pre-2015 vintage; comparison only)"
+      }
+    },
+    {
+      "source_key": "India_Maps_Data_UP_Districts_SOI_Census_mirror",
+      "n_features": 1,
+      "geom_type": "Polygon",
+      "original_crs": "EPSG:4326",
+      "is_valid_4326": true,
+      "validity_4326": "Valid Geometry",
+      "is_valid_32644": true,
+      "vertex_count": 159,
+      "area_geodesic_wgs84_km2": 4218.761,
+      "area_epsg32644_km2": 4219.876,
+      "area_epsg6933_km2": 4218.769,
+      "utm44n_vs_geodesic_diff_pct": 0.02644,
+      "diff_from_4054_km2": 164.761,
+      "diff_from_4054_pct": 4.064,
+      "perimeter_epsg32644_km": 407.411,
+      "lon_min": 82.66564,
+      "lat_min": 25.63602,
+      "lon_max": 83.46818,
+      "lat_max": 26.41137,
+      "centroid_lon": 83.06725,
+      "centroid_lat": 26.04555,
+      "meta": {
+        "source_url": "https://raw.githubusercontent.com/udit-001/india-maps-data/main/geojson/states/uttar-pradesh.geojson",
+        "matched_name": "Azamgarh",
+        "columns": [
+          "dt_code",
+          "district",
+          "st_code",
+          "year",
+          "st_nm",
+          "geometry"
+        ],
+        "note": "Community mirror of Census/SOI UP districts GeoJSON (verification comparison only)"
+      }
+    }
+  ],
+  "pairwise_comparison_epsg32644": [
+    {
+      "source_a": "geoBoundaries_gbOpen_IND_ADM2",
+      "source_b": "OpenStreetMap_Nominatim_ODbL",
+      "iou": 0.94752,
+      "intersection_km2": 4178.192,
+      "symmetric_diff_km2": 231.432
+    },
+    {
+      "source_a": "geoBoundaries_gbOpen_IND_ADM2",
+      "source_b": "GADM_via_geohacker_india_district",
+      "iou": 0.83674,
+      "intersection_km2": 3767.216,
+      "symmetric_diff_km2": 735.022
+    },
+    {
+      "source_a": "geoBoundaries_gbOpen_IND_ADM2",
+      "source_b": "India_Maps_Data_UP_Districts_SOI_Census_mirror",
+      "iou": 0.94442,
+      "intersection_km2": 4173.094,
+      "symmetric_diff_km2": 245.586
+    },
+    {
+      "source_a": "OpenStreetMap_Nominatim_ODbL",
+      "source_b": "GADM_via_geohacker_india_district",
+      "iou": 0.86974,
+      "intersection_km2": 3774.117,
+      "symmetric_diff_km2": 565.238
+    },
+    {
+      "source_a": "OpenStreetMap_Nominatim_ODbL",
+      "source_b": "India_Maps_Data_UP_Districts_SOI_Census_mirror",
+      "iou": 0.98236,
+      "intersection_km2": 4180.367,
+      "symmetric_diff_km2": 75.059
+    },
+    {
+      "source_a": "GADM_via_geohacker_india_district",
+      "source_b": "India_Maps_Data_UP_Districts_SOI_Census_mirror",
+      "iou": 0.87019,
+      "intersection_km2": 3777.01,
+      "symmetric_diff_km2": 563.41
+    }
+  ],
+  "errors": []
+}
