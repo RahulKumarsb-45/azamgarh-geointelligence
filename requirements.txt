@@ -1,0 +1,25 @@
+# Core Geospatial & Scientific Computing
+numpy>=1.26.0
+pandas>=2.2.0
+scipy>=1.12.0
+geopandas>=0.14.0
+rasterio>=1.3.10
+pyproj>=3.6.0
+shapely>=2.0.0
+pyyaml>=6.0.1
+pillow>=10.2.0
+
+# Machine Learning & Modeling
+scikit-learn>=1.4.0
+joblib>=1.3.2
+
+# Visualization & Interactive Dashboard
+streamlit>=1.57.0
+plotly>=5.20.0
+folium>=0.16.0
+streamlit-folium>=0.20.0
+matplotlib>=3.9.0
+
+# Google Earth Engine (optional — required only for re-running Phases 2–7 pipelines, NOT for the dashboard)
+# earthengine-api>=1.0.0
+# geemap>=0.32.0
