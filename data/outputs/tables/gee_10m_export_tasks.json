@@ -1,0 +1,42 @@
+[
+  {
+    "year": 2019,
+    "task_id": "PWVQJJXZLPVZL7ID62NXYPEO",
+    "asset_id": "projects/azamgarh-lulc/assets/lulc_10m/azamgarh_lulc_2019_10m"
+  },
+  {
+    "year": 2020,
+    "task_id": "OYMB5AD6BDVCQ5SGK2H5HSDL",
+    "asset_id": "projects/azamgarh-lulc/assets/lulc_10m/azamgarh_lulc_2020_10m"
+  },
+  {
+    "year": 2021,
+    "task_id": "RWGJ6NSGMYLJS4UF2IRR7DF2",
+    "asset_id": "projects/azamgarh-lulc/assets/lulc_10m/azamgarh_lulc_2021_10m"
+  },
+  {
+    "year": 2022,
+    "task_id": "NSIFQ5SDWNI6T3QULGKSFHAB",
+    "asset_id": "projects/azamgarh-lulc/assets/lulc_10m/azamgarh_lulc_2022_10m"
+  },
+  {
+    "year": 2023,
+    "task_id": "XTDC3WLFHYXIR3BBDYGIKJ2S",
+    "asset_id": "projects/azamgarh-lulc/assets/lulc_10m/azamgarh_lulc_2023_10m"
+  },
+  {
+    "year": 2024,
+    "task_id": "2KQTCCZTYA3GLNQYZ3NERVWC",
+    "asset_id": "projects/azamgarh-lulc/assets/lulc_10m/azamgarh_lulc_2024_10m"
+  },
+  {
+    "year": 2025,
+    "task_id": "FFF4WM6E22GWQLNPBUGXD35L",
+    "asset_id": "projects/azamgarh-lulc/assets/lulc_10m/azamgarh_lulc_2025_10m"
+  },
+  {
+    "year": 2026,
+    "task_id": "AXZ3IVXY7HA6RXEDX523SNWO",
+    "asset_id": "projects/azamgarh-lulc/assets/lulc_10m/azamgarh_lulc_2026_10m"
+  }
+]

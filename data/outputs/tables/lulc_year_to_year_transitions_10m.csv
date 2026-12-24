@@ -1,0 +1,201 @@
+from_year,to_year,from_class_id,to_class_id,from_class,to_class,area_km2,is_persistence
+2019,2020,1,1,Agriculture / Cropland,Agriculture / Cropland,2817.63,True
+2019,2020,1,2,Agriculture / Cropland,Vegetation,195.525,False
+2019,2020,1,3,Agriculture / Cropland,Water Bodies,17.697,False
+2019,2020,1,4,Agriculture / Cropland,Built-up Areas,82.246,False
+2019,2020,1,5,Agriculture / Cropland,Barren / Open Land,5.29,False
+2019,2020,2,1,Vegetation,Agriculture / Cropland,43.621,False
+2019,2020,2,2,Vegetation,Vegetation,313.125,True
+2019,2020,2,3,Vegetation,Water Bodies,3.047,False
+2019,2020,2,4,Vegetation,Built-up Areas,14.65,False
+2019,2020,2,5,Vegetation,Barren / Open Land,0.177,False
+2019,2020,3,1,Water Bodies,Agriculture / Cropland,6.302,False
+2019,2020,3,2,Water Bodies,Vegetation,11.713,False
+2019,2020,3,3,Water Bodies,Water Bodies,61.756,True
+2019,2020,3,4,Water Bodies,Built-up Areas,1.754,False
+2019,2020,3,5,Water Bodies,Barren / Open Land,6.578,False
+2019,2020,4,1,Built-up Areas,Agriculture / Cropland,114.985,False
+2019,2020,4,2,Built-up Areas,Vegetation,50.524,False
+2019,2020,4,3,Built-up Areas,Water Bodies,3.061,False
+2019,2020,4,4,Built-up Areas,Built-up Areas,353.813,True
+2019,2020,4,5,Built-up Areas,Barren / Open Land,6.903,False
+2019,2020,5,1,Barren / Open Land,Agriculture / Cropland,26.942,False
+2019,2020,5,2,Barren / Open Land,Vegetation,0.592,False
+2019,2020,5,3,Barren / Open Land,Water Bodies,7.624,False
+2019,2020,5,4,Barren / Open Land,Built-up Areas,19.371,False
+2019,2020,5,5,Barren / Open Land,Barren / Open Land,51.127,True
+2020,2021,1,1,Agriculture / Cropland,Agriculture / Cropland,2823.879,True
+2020,2021,1,2,Agriculture / Cropland,Vegetation,70.789,False
+2020,2021,1,3,Agriculture / Cropland,Water Bodies,8.385,False
+2020,2021,1,4,Agriculture / Cropland,Built-up Areas,92.823,False
+2020,2021,1,5,Agriculture / Cropland,Barren / Open Land,13.606,False
+2020,2021,2,1,Vegetation,Agriculture / Cropland,112.912,False
+2020,2021,2,2,Vegetation,Vegetation,413.986,True
+2020,2021,2,3,Vegetation,Water Bodies,3.305,False
+2020,2021,2,4,Vegetation,Built-up Areas,40.947,False
+2020,2021,2,5,Vegetation,Barren / Open Land,0.329,False
+2020,2021,3,1,Water Bodies,Agriculture / Cropland,12.155,False
+2020,2021,3,2,Water Bodies,Vegetation,12.34,False
+2020,2021,3,3,Water Bodies,Water Bodies,53.66,True
+2020,2021,3,4,Water Bodies,Built-up Areas,1.361,False
+2020,2021,3,5,Water Bodies,Barren / Open Land,13.67,False
+2020,2021,4,1,Built-up Areas,Agriculture / Cropland,88.794,False
+2020,2021,4,2,Built-up Areas,Vegetation,18.104,False
+2020,2021,4,3,Built-up Areas,Water Bodies,2.288,False
+2020,2021,4,4,Built-up Areas,Built-up Areas,354.647,True
+2020,2021,4,5,Built-up Areas,Barren / Open Land,8.002,False
+2020,2021,5,1,Barren / Open Land,Agriculture / Cropland,8.098,False
+2020,2021,5,2,Barren / Open Land,Vegetation,0.06,False
+2020,2021,5,3,Barren / Open Land,Water Bodies,4.404,False
+2020,2021,5,4,Barren / Open Land,Built-up Areas,11.168,False
+2020,2021,5,5,Barren / Open Land,Barren / Open Land,46.345,True
+2021,2022,1,1,Agriculture / Cropland,Agriculture / Cropland,2825.062,True
+2021,2022,1,2,Agriculture / Cropland,Vegetation,113.405,False
+2021,2022,1,3,Agriculture / Cropland,Water Bodies,4.538,False
+2021,2022,1,4,Agriculture / Cropland,Built-up Areas,90.295,False
+2021,2022,1,5,Agriculture / Cropland,Barren / Open Land,12.538,False
+2021,2022,2,1,Vegetation,Agriculture / Cropland,74.845,False
+2021,2022,2,2,Vegetation,Vegetation,419.209,True
+2021,2022,2,3,Vegetation,Water Bodies,1.718,False
+2021,2022,2,4,Vegetation,Built-up Areas,19.371,False
+2021,2022,2,5,Vegetation,Barren / Open Land,0.137,False
+2021,2022,3,1,Water Bodies,Agriculture / Cropland,4.767,False
+2021,2022,3,2,Water Bodies,Vegetation,12.053,False
+2021,2022,3,3,Water Bodies,Water Bodies,43.114,True
+2021,2022,3,4,Water Bodies,Built-up Areas,2.297,False
+2021,2022,3,5,Water Bodies,Barren / Open Land,9.811,False
+2021,2022,4,1,Built-up Areas,Agriculture / Cropland,91.813,False
+2021,2022,4,2,Built-up Areas,Vegetation,43.003,False
+2021,2022,4,3,Built-up Areas,Water Bodies,1.275,False
+2021,2022,4,4,Built-up Areas,Built-up Areas,356.448,True
+2021,2022,4,5,Built-up Areas,Barren / Open Land,8.406,False
+2021,2022,5,1,Barren / Open Land,Agriculture / Cropland,7.361,False
+2021,2022,5,2,Barren / Open Land,Vegetation,0.536,False
+2021,2022,5,3,Barren / Open Land,Water Bodies,7.879,False
+2021,2022,5,4,Barren / Open Land,Built-up Areas,16.636,False
+2021,2022,5,5,Barren / Open Land,Barren / Open Land,49.539,True
+2022,2023,1,1,Agriculture / Cropland,Agriculture / Cropland,2821.236,True
+2022,2023,1,2,Agriculture / Cropland,Vegetation,94.816,False
+2022,2023,1,3,Agriculture / Cropland,Water Bodies,2.974,False
+2022,2023,1,4,Agriculture / Cropland,Built-up Areas,74.162,False
+2022,2023,1,5,Agriculture / Cropland,Barren / Open Land,10.659,False
+2022,2023,2,1,Vegetation,Agriculture / Cropland,101.537,False
+2022,2023,2,2,Vegetation,Vegetation,454.351,True
+2022,2023,2,3,Vegetation,Water Bodies,2.458,False
+2022,2023,2,4,Vegetation,Built-up Areas,29.588,False
+2022,2023,2,5,Vegetation,Barren / Open Land,0.272,False
+2022,2023,3,1,Water Bodies,Agriculture / Cropland,4.091,False
+2022,2023,3,2,Water Bodies,Vegetation,5.256,False
+2022,2023,3,3,Water Bodies,Water Bodies,35.349,True
+2022,2023,3,4,Water Bodies,Built-up Areas,1.793,False
+2022,2023,3,5,Water Bodies,Barren / Open Land,12.034,False
+2022,2023,4,1,Built-up Areas,Agriculture / Cropland,95.934,False
+2022,2023,4,2,Built-up Areas,Vegetation,26.004,False
+2022,2023,4,3,Built-up Areas,Water Bodies,0.715,False
+2022,2023,4,4,Built-up Areas,Built-up Areas,354.069,True
+2022,2023,4,5,Built-up Areas,Barren / Open Land,8.324,False
+2022,2023,5,1,Barren / Open Land,Agriculture / Cropland,10.491,False
+2022,2023,5,2,Barren / Open Land,Vegetation,0.42,False
+2022,2023,5,3,Barren / Open Land,Water Bodies,4.671,False
+2022,2023,5,4,Barren / Open Land,Built-up Areas,11.944,False
+2022,2023,5,5,Barren / Open Land,Barren / Open Land,52.905,True
+2023,2024,1,1,Agriculture / Cropland,Agriculture / Cropland,2917.63,True
+2023,2024,1,2,Agriculture / Cropland,Vegetation,56.819,False
+2023,2024,1,3,Agriculture / Cropland,Water Bodies,3.318,False
+2023,2024,1,4,Agriculture / Cropland,Built-up Areas,44.165,False
+2023,2024,1,5,Agriculture / Cropland,Barren / Open Land,11.356,False
+2023,2024,2,1,Vegetation,Agriculture / Cropland,131.556,False
+2023,2024,2,2,Vegetation,Vegetation,421.053,True
+2023,2024,2,3,Vegetation,Water Bodies,3.558,False
+2023,2024,2,4,Vegetation,Built-up Areas,24.345,False
+2023,2024,2,5,Vegetation,Barren / Open Land,0.335,False
+2023,2024,3,1,Water Bodies,Agriculture / Cropland,2.506,False
+2023,2024,3,2,Water Bodies,Vegetation,3.181,False
+2023,2024,3,3,Water Bodies,Water Bodies,33.065,True
+2023,2024,3,4,Water Bodies,Built-up Areas,0.714,False
+2023,2024,3,5,Water Bodies,Barren / Open Land,6.702,False
+2023,2024,4,1,Built-up Areas,Agriculture / Cropland,110.402,False
+2023,2024,4,2,Built-up Areas,Vegetation,22.182,False
+2023,2024,4,3,Built-up Areas,Water Bodies,1.629,False
+2023,2024,4,4,Built-up Areas,Built-up Areas,328.852,True
+2023,2024,4,5,Built-up Areas,Barren / Open Land,8.492,False
+2023,2024,5,1,Barren / Open Land,Agriculture / Cropland,11.737,False
+2023,2024,5,2,Barren / Open Land,Vegetation,0.427,False
+2023,2024,5,3,Barren / Open Land,Water Bodies,5.862,False
+2023,2024,5,4,Barren / Open Land,Built-up Areas,9.808,False
+2023,2024,5,5,Barren / Open Land,Barren / Open Land,56.36,True
+2024,2025,1,1,Agriculture / Cropland,Agriculture / Cropland,2961.331,True
+2024,2025,1,2,Agriculture / Cropland,Vegetation,115.105,False
+2024,2025,1,3,Agriculture / Cropland,Water Bodies,4.339,False
+2024,2025,1,4,Agriculture / Cropland,Built-up Areas,80.936,False
+2024,2025,1,5,Agriculture / Cropland,Barren / Open Land,12.121,False
+2024,2025,2,1,Vegetation,Agriculture / Cropland,66.717,False
+2024,2025,2,2,Vegetation,Vegetation,417.539,True
+2024,2025,2,3,Vegetation,Water Bodies,2.811,False
+2024,2025,2,4,Vegetation,Built-up Areas,16.382,False
+2024,2025,2,5,Vegetation,Barren / Open Land,0.214,False
+2024,2025,3,1,Water Bodies,Agriculture / Cropland,1.974,False
+2024,2025,3,2,Water Bodies,Vegetation,3.426,False
+2024,2025,3,3,Water Bodies,Water Bodies,32.788,True
+2024,2025,3,4,Water Bodies,Built-up Areas,0.783,False
+2024,2025,3,5,Water Bodies,Barren / Open Land,8.462,False
+2024,2025,4,1,Built-up Areas,Agriculture / Cropland,50.076,False
+2024,2025,4,2,Built-up Areas,Vegetation,28.075,False
+2024,2025,4,3,Built-up Areas,Water Bodies,0.767,False
+2024,2025,4,4,Built-up Areas,Built-up Areas,322.369,True
+2024,2025,4,5,Built-up Areas,Barren / Open Land,6.598,False
+2024,2025,5,1,Barren / Open Land,Agriculture / Cropland,12.221,False
+2024,2025,5,2,Barren / Open Land,Vegetation,0.284,False
+2024,2025,5,3,Barren / Open Land,Water Bodies,5.977,False
+2024,2025,5,4,Barren / Open Land,Built-up Areas,12.725,False
+2024,2025,5,5,Barren / Open Land,Barren / Open Land,52.037,True
+2025,2026,1,1,Agriculture / Cropland,Agriculture / Cropland,2888.79,True
+2025,2026,1,2,Agriculture / Cropland,Vegetation,126.076,False
+2025,2026,1,3,Agriculture / Cropland,Water Bodies,3.615,False
+2025,2026,1,4,Agriculture / Cropland,Built-up Areas,67.305,False
+2025,2026,1,5,Agriculture / Cropland,Barren / Open Land,6.533,False
+2025,2026,2,1,Vegetation,Agriculture / Cropland,67.986,False
+2025,2026,2,2,Vegetation,Vegetation,468.401,True
+2025,2026,2,3,Vegetation,Water Bodies,2.97,False
+2025,2026,2,4,Vegetation,Built-up Areas,24.76,False
+2025,2026,2,5,Vegetation,Barren / Open Land,0.305,False
+2025,2026,3,1,Water Bodies,Agriculture / Cropland,1.741,False
+2025,2026,3,2,Water Bodies,Vegetation,4.683,False
+2025,2026,3,3,Water Bodies,Water Bodies,31.88,True
+2025,2026,3,4,Water Bodies,Built-up Areas,0.55,False
+2025,2026,3,5,Water Bodies,Barren / Open Land,7.818,False
+2025,2026,4,1,Built-up Areas,Agriculture / Cropland,57.845,False
+2025,2026,4,2,Built-up Areas,Vegetation,25.785,False
+2025,2026,4,3,Built-up Areas,Water Bodies,1.225,False
+2025,2026,4,4,Built-up Areas,Built-up Areas,343.922,True
+2025,2026,4,5,Built-up Areas,Barren / Open Land,4.418,False
+2025,2026,5,1,Barren / Open Land,Agriculture / Cropland,13.253,False
+2025,2026,5,2,Barren / Open Land,Vegetation,0.602,False
+2025,2026,5,3,Barren / Open Land,Water Bodies,7.073,False
+2025,2026,5,4,Barren / Open Land,Built-up Areas,16.092,False
+2025,2026,5,5,Barren / Open Land,Barren / Open Land,42.41,True
+2019,2026,1,1,Agriculture / Cropland,Agriculture / Cropland,2773.582,True
+2019,2026,1,2,Agriculture / Cropland,Vegetation,230.196,False
+2019,2026,1,3,Agriculture / Cropland,Water Bodies,9.659,False
+2019,2026,1,4,Agriculture / Cropland,Built-up Areas,89.188,False
+2019,2026,1,5,Agriculture / Cropland,Barren / Open Land,15.764,False
+2019,2026,2,1,Vegetation,Agriculture / Cropland,65.593,False
+2019,2026,2,2,Vegetation,Vegetation,275.634,True
+2019,2026,2,3,Vegetation,Water Bodies,2.365,False
+2019,2026,2,4,Vegetation,Built-up Areas,29.597,False
+2019,2026,2,5,Vegetation,Barren / Open Land,1.432,False
+2019,2026,3,1,Water Bodies,Agriculture / Cropland,17.505,False
+2019,2026,3,2,Water Bodies,Vegetation,32.486,False
+2019,2026,3,3,Water Bodies,Water Bodies,24.247,True
+2019,2026,3,4,Water Bodies,Built-up Areas,4.581,False
+2019,2026,3,5,Water Bodies,Barren / Open Land,9.268,False
+2019,2026,4,1,Built-up Areas,Agriculture / Cropland,130.487,False
+2019,2026,4,2,Built-up Areas,Vegetation,80.655,False
+2019,2026,4,3,Built-up Areas,Water Bodies,4.331,False
+2019,2026,4,4,Built-up Areas,Built-up Areas,300.48,True
+2019,2026,4,5,Built-up Areas,Barren / Open Land,13.333,False
+2019,2026,5,1,Barren / Open Land,Agriculture / Cropland,42.448,False
+2019,2026,5,2,Barren / Open Land,Vegetation,6.576,False
+2019,2026,5,3,Barren / Open Land,Water Bodies,6.162,False
+2019,2026,5,4,Barren / Open Land,Built-up Areas,28.783,False
+2019,2026,5,5,Barren / Open Land,Barren / Open Land,21.687,True
