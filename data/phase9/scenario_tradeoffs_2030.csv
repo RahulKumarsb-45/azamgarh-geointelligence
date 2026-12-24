@@ -1,0 +1,4 @@
+scenario,agri_2030_km2,agri_delta_km2,veg_2030_km2,veg_delta_km2,water_2030_km2,water_delta_km2,built_2030_km2,built_delta_km2,barren_2030_km2,barren_delta_km2,built_gain_per_veg_net,data_type
+BAU,3293.08,-23.89,481.08,17.48,35.32,-1.45,387.02,14.53,44.47,-6.67,0.83,PREDICTED_EXPLORATORY_SCENARIO
+Development,3289.27,-27.7,467.68,4.08,34.75,-2.02,408.93,36.44,40.34,-10.8,8.93,PREDICTED_EXPLORATORY_SCENARIO
+Conservation,3289.53,-27.44,492.29,28.69,38.06,1.29,379.67,7.18,41.42,-9.72,0.25,PREDICTED_EXPLORATORY_SCENARIO
