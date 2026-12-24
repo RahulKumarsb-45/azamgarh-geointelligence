@@ -1,0 +1,276 @@
+pair,from_year,to_year,from_class_id,to_class_id,from_class,to_class,area_km2
+2019->2020,2019,2020,1,1,Agriculture / Cropland,Agriculture / Cropland,3072.019
+2019->2020,2019,2020,1,2,Agriculture / Cropland,Vegetation,20.255
+2019->2020,2019,2020,1,3,Agriculture / Cropland,Water Bodies,5.025
+2019->2020,2019,2020,1,4,Agriculture / Cropland,Built-up Areas,9.842
+2019->2020,2019,2020,1,5,Agriculture / Cropland,Barren / Open Land,1.833
+2019->2020,2019,2020,2,1,Vegetation,Agriculture / Cropland,7.653
+2019->2020,2019,2020,2,2,Vegetation,Vegetation,456.903
+2019->2020,2019,2020,2,3,Vegetation,Water Bodies,0.594
+2019->2020,2019,2020,2,4,Vegetation,Built-up Areas,5.141
+2019->2020,2019,2020,2,5,Vegetation,Barren / Open Land,0.099
+2019->2020,2019,2020,3,1,Water Bodies,Agriculture / Cropland,1.345
+2019->2020,2019,2020,3,2,Water Bodies,Vegetation,2.08
+2019->2020,2019,2020,3,3,Water Bodies,Water Bodies,75.807
+2019->2020,2019,2020,3,4,Water Bodies,Built-up Areas,0.754
+2019->2020,2019,2020,3,5,Water Bodies,Barren / Open Land,3.491
+2019->2020,2019,2020,4,1,Built-up Areas,Agriculture / Cropland,16.743
+2019->2020,2019,2020,4,2,Built-up Areas,Vegetation,9.824
+2019->2020,2019,2020,4,3,Built-up Areas,Water Bodies,1.242
+2019->2020,2019,2020,4,4,Built-up Areas,Built-up Areas,443.561
+2019->2020,2019,2020,4,5,Built-up Areas,Barren / Open Land,2.081
+2019->2020,2019,2020,5,1,Barren / Open Land,Agriculture / Cropland,6.05
+2019->2020,2019,2020,5,2,Barren / Open Land,Vegetation,0.342
+2019->2020,2019,2020,5,3,Barren / Open Land,Water Bodies,2.332
+2019->2020,2019,2020,5,4,Barren / Open Land,Built-up Areas,6.849
+2019->2020,2019,2020,5,5,Barren / Open Land,Barren / Open Land,64.189
+2020->2021,2020,2021,1,1,Agriculture / Cropland,Agriculture / Cropland,3001.863
+2020->2021,2020,2021,1,2,Agriculture / Cropland,Vegetation,54.593
+2020->2021,2020,2021,1,3,Agriculture / Cropland,Water Bodies,6.663
+2020->2021,2020,2021,1,4,Agriculture / Cropland,Built-up Areas,32.067
+2020->2021,2020,2021,1,5,Agriculture / Cropland,Barren / Open Land,8.624
+2020->2021,2020,2021,2,1,Vegetation,Agriculture / Cropland,21.998
+2020->2021,2020,2021,2,2,Vegetation,Vegetation,448.952
+2020->2021,2020,2021,2,3,Vegetation,Water Bodies,1.129
+2020->2021,2020,2021,2,4,Vegetation,Built-up Areas,17.003
+2020->2021,2020,2021,2,5,Vegetation,Barren / Open Land,0.322
+2020->2021,2020,2021,3,1,Water Bodies,Agriculture / Cropland,3.984
+2020->2021,2020,2021,3,2,Water Bodies,Vegetation,11.495
+2020->2021,2020,2021,3,3,Water Bodies,Water Bodies,59.808
+2020->2021,2020,2021,3,4,Water Bodies,Built-up Areas,1.001
+2020->2021,2020,2021,3,5,Water Bodies,Barren / Open Land,8.713
+2020->2021,2020,2021,4,1,Built-up Areas,Agriculture / Cropland,41.584
+2020->2021,2020,2021,4,2,Built-up Areas,Vegetation,17.994
+2020->2021,2020,2021,4,3,Built-up Areas,Water Bodies,1.884
+2020->2021,2020,2021,4,4,Built-up Areas,Built-up Areas,400.844
+2020->2021,2020,2021,4,5,Built-up Areas,Barren / Open Land,3.841
+2020->2021,2020,2021,5,1,Barren / Open Land,Agriculture / Cropland,5.693
+2020->2021,2020,2021,5,2,Barren / Open Land,Vegetation,0.054
+2020->2021,2020,2021,5,3,Barren / Open Land,Water Bodies,2.62
+2020->2021,2020,2021,5,4,Barren / Open Land,Built-up Areas,8.339
+2020->2021,2020,2021,5,5,Barren / Open Land,Barren / Open Land,54.987
+2021->2022,2021,2022,1,1,Agriculture / Cropland,Agriculture / Cropland,2994.941
+2021->2022,2021,2022,1,2,Agriculture / Cropland,Vegetation,43.558
+2021->2022,2021,2022,1,3,Agriculture / Cropland,Water Bodies,3.241
+2021->2022,2021,2022,1,4,Agriculture / Cropland,Built-up Areas,27.086
+2021->2022,2021,2022,1,5,Agriculture / Cropland,Barren / Open Land,6.296
+2021->2022,2021,2022,2,1,Vegetation,Agriculture / Cropland,39.21
+2021->2022,2021,2022,2,2,Vegetation,Vegetation,478.901
+2021->2022,2021,2022,2,3,Vegetation,Water Bodies,0.85
+2021->2022,2021,2022,2,4,Vegetation,Built-up Areas,13.995
+2021->2022,2021,2022,2,5,Vegetation,Barren / Open Land,0.133
+2021->2022,2021,2022,3,1,Water Bodies,Agriculture / Cropland,3.147
+2021->2022,2021,2022,3,2,Water Bodies,Vegetation,9.305
+2021->2022,2021,2022,3,3,Water Bodies,Water Bodies,48.77
+2021->2022,2021,2022,3,4,Water Bodies,Built-up Areas,1.942
+2021->2022,2021,2022,3,5,Water Bodies,Barren / Open Land,8.94
+2021->2022,2021,2022,4,1,Built-up Areas,Agriculture / Cropland,34.817
+2021->2022,2021,2022,4,2,Built-up Areas,Vegetation,21.739
+2021->2022,2021,2022,4,3,Built-up Areas,Water Bodies,1.039
+2021->2022,2021,2022,4,4,Built-up Areas,Built-up Areas,396.689
+2021->2022,2021,2022,4,5,Built-up Areas,Barren / Open Land,4.97
+2021->2022,2021,2022,5,1,Barren / Open Land,Agriculture / Cropland,3.993
+2021->2022,2021,2022,5,2,Barren / Open Land,Vegetation,0.529
+2021->2022,2021,2022,5,3,Barren / Open Land,Water Bodies,2.715
+2021->2022,2021,2022,5,4,Barren / Open Land,Built-up Areas,12.988
+2021->2022,2021,2022,5,5,Barren / Open Land,Barren / Open Land,56.263
+2022->2023,2022,2023,1,1,Agriculture / Cropland,Agriculture / Cropland,3013.53
+2022->2023,2022,2023,1,2,Agriculture / Cropland,Vegetation,36.16
+2022->2023,2022,2023,1,3,Agriculture / Cropland,Water Bodies,2.522
+2022->2023,2022,2023,1,4,Agriculture / Cropland,Built-up Areas,17.676
+2022->2023,2022,2023,1,5,Agriculture / Cropland,Barren / Open Land,6.221
+2022->2023,2022,2023,2,1,Vegetation,Agriculture / Cropland,48.752
+2022->2023,2022,2023,2,2,Vegetation,Vegetation,487.831
+2022->2023,2022,2023,2,3,Vegetation,Water Bodies,1.053
+2022->2023,2022,2023,2,4,Vegetation,Built-up Areas,16.141
+2022->2023,2022,2023,2,5,Vegetation,Barren / Open Land,0.254
+2022->2023,2022,2023,3,1,Water Bodies,Agriculture / Cropland,2.832
+2022->2023,2022,2023,3,2,Water Bodies,Vegetation,4.356
+2022->2023,2022,2023,3,3,Water Bodies,Water Bodies,40.481
+2022->2023,2022,2023,3,4,Water Bodies,Built-up Areas,1.446
+2022->2023,2022,2023,3,5,Water Bodies,Barren / Open Land,7.502
+2022->2023,2022,2023,4,1,Built-up Areas,Agriculture / Cropland,40.835
+2022->2023,2022,2023,4,2,Built-up Areas,Vegetation,17.878
+2022->2023,2022,2023,4,3,Built-up Areas,Water Bodies,0.53
+2022->2023,2022,2023,4,4,Built-up Areas,Built-up Areas,388.579
+2022->2023,2022,2023,4,5,Built-up Areas,Barren / Open Land,4.878
+2022->2023,2022,2023,5,1,Barren / Open Land,Agriculture / Cropland,4.426
+2022->2023,2022,2023,5,2,Barren / Open Land,Vegetation,0.416
+2022->2023,2022,2023,5,3,Barren / Open Land,Water Bodies,3.274
+2022->2023,2022,2023,5,4,Barren / Open Land,Built-up Areas,8.783
+2022->2023,2022,2023,5,5,Barren / Open Land,Barren / Open Land,59.702
+2023->2024,2023,2024,1,1,Agriculture / Cropland,Agriculture / Cropland,3048.535
+2023->2024,2023,2024,1,2,Agriculture / Cropland,Vegetation,30.098
+2023->2024,2023,2024,1,3,Agriculture / Cropland,Water Bodies,2.556
+2023->2024,2023,2024,1,4,Agriculture / Cropland,Built-up Areas,23.591
+2023->2024,2023,2024,1,5,Agriculture / Cropland,Barren / Open Land,5.596
+2023->2024,2023,2024,2,1,Vegetation,Agriculture / Cropland,49.864
+2023->2024,2023,2024,2,2,Vegetation,Vegetation,481.225
+2023->2024,2023,2024,2,3,Vegetation,Water Bodies,2.255
+2023->2024,2023,2024,2,4,Vegetation,Built-up Areas,12.989
+2023->2024,2023,2024,2,5,Vegetation,Barren / Open Land,0.306
+2023->2024,2023,2024,3,1,Water Bodies,Agriculture / Cropland,1.753
+2023->2024,2023,2024,3,2,Water Bodies,Vegetation,2.223
+2023->2024,2023,2024,3,3,Water Bodies,Water Bodies,38.75
+2023->2024,2023,2024,3,4,Water Bodies,Built-up Areas,0.502
+2023->2024,2023,2024,3,5,Water Bodies,Barren / Open Land,4.632
+2023->2024,2023,2024,4,1,Built-up Areas,Agriculture / Cropland,42.313
+2023->2024,2023,2024,4,2,Built-up Areas,Vegetation,13.276
+2023->2024,2023,2024,4,3,Built-up Areas,Water Bodies,1.311
+2023->2024,2023,2024,4,4,Built-up Areas,Built-up Areas,370.654
+2023->2024,2023,2024,4,5,Built-up Areas,Barren / Open Land,5.07
+2023->2024,2023,2024,5,1,Barren / Open Land,Agriculture / Cropland,6.739
+2023->2024,2023,2024,5,2,Barren / Open Land,Vegetation,0.41
+2023->2024,2023,2024,5,3,Barren / Open Land,Water Bodies,2.501
+2023->2024,2023,2024,5,4,Barren / Open Land,Built-up Areas,6.762
+2023->2024,2023,2024,5,5,Barren / Open Land,Barren / Open Land,62.144
+2024->2025,2024,2025,1,1,Agriculture / Cropland,Agriculture / Cropland,3062.748
+2024->2025,2024,2025,1,2,Agriculture / Cropland,Vegetation,50.743
+2024->2025,2024,2025,1,3,Agriculture / Cropland,Water Bodies,3.332
+2024->2025,2024,2025,1,4,Agriculture / Cropland,Built-up Areas,26.532
+2024->2025,2024,2025,1,5,Agriculture / Cropland,Barren / Open Land,5.849
+2024->2025,2024,2025,2,1,Vegetation,Agriculture / Cropland,33.96
+2024->2025,2024,2025,2,2,Vegetation,Vegetation,481.657
+2024->2025,2024,2025,2,3,Vegetation,Water Bodies,1.372
+2024->2025,2024,2025,2,4,Vegetation,Built-up Areas,10.051
+2024->2025,2024,2025,2,5,Vegetation,Barren / Open Land,0.19
+2024->2025,2024,2025,3,1,Water Bodies,Agriculture / Cropland,1.27
+2024->2025,2024,2025,3,2,Water Bodies,Vegetation,2.134
+2024->2025,2024,2025,3,3,Water Bodies,Water Bodies,38.066
+2024->2025,2024,2025,3,4,Water Bodies,Built-up Areas,0.547
+2024->2025,2024,2025,3,5,Water Bodies,Barren / Open Land,5.358
+2024->2025,2024,2025,4,1,Built-up Areas,Agriculture / Cropland,27.621
+2024->2025,2024,2025,4,2,Built-up Areas,Vegetation,15.49
+2024->2025,2024,2025,4,3,Built-up Areas,Water Bodies,0.562
+2024->2025,2024,2025,4,4,Built-up Areas,Built-up Areas,367.938
+2024->2025,2024,2025,4,5,Built-up Areas,Barren / Open Land,2.886
+2024->2025,2024,2025,5,1,Barren / Open Land,Agriculture / Cropland,6.786
+2024->2025,2024,2025,5,2,Barren / Open Land,Vegetation,0.255
+2024->2025,2024,2025,5,3,Barren / Open Land,Water Bodies,3.313
+2024->2025,2024,2025,5,4,Barren / Open Land,Built-up Areas,9.84
+2024->2025,2024,2025,5,5,Barren / Open Land,Barren / Open Land,57.554
+2025->2026,2025,2026,1,1,Agriculture / Cropland,Agriculture / Cropland,3108.45
+2025->2026,2025,2026,1,2,Agriculture / Cropland,Vegetation,14.467
+2025->2026,2025,2026,1,3,Agriculture / Cropland,Water Bodies,1.071
+2025->2026,2025,2026,1,4,Agriculture / Cropland,Built-up Areas,7.269
+2025->2026,2025,2026,1,5,Agriculture / Cropland,Barren / Open Land,1.127
+2025->2026,2025,2026,2,1,Vegetation,Agriculture / Cropland,6.155
+2025->2026,2025,2026,2,2,Vegetation,Vegetation,537.584
+2025->2026,2025,2026,2,3,Vegetation,Water Bodies,0.824
+2025->2026,2025,2026,2,4,Vegetation,Built-up Areas,5.569
+2025->2026,2025,2026,2,5,Vegetation,Barren / Open Land,0.142
+2025->2026,2025,2026,3,1,Water Bodies,Agriculture / Cropland,0.281
+2025->2026,2025,2026,3,2,Water Bodies,Vegetation,1.135
+2025->2026,2025,2026,3,3,Water Bodies,Water Bodies,42.288
+2025->2026,2025,2026,3,4,Water Bodies,Built-up Areas,0.153
+2025->2026,2025,2026,3,5,Water Bodies,Barren / Open Land,2.778
+2025->2026,2025,2026,4,1,Built-up Areas,Agriculture / Cropland,8.053
+2025->2026,2025,2026,4,2,Built-up Areas,Vegetation,8.573
+2025->2026,2025,2026,4,3,Built-up Areas,Water Bodies,0.763
+2025->2026,2025,2026,4,4,Built-up Areas,Built-up Areas,396.205
+2025->2026,2025,2026,4,5,Built-up Areas,Barren / Open Land,1.313
+2025->2026,2025,2026,5,1,Barren / Open Land,Agriculture / Cropland,1.682
+2025->2026,2025,2026,5,2,Barren / Open Land,Vegetation,0.183
+2025->2026,2025,2026,5,3,Barren / Open Land,Water Bodies,2.743
+2025->2026,2025,2026,5,4,Barren / Open Land,Built-up Areas,3.659
+2025->2026,2025,2026,5,5,Barren / Open Land,Barren / Open Land,63.57
+2020->2025,2020,2025,1,1,Agriculture / Cropland,Agriculture / Cropland,2917.871
+2020->2025,2020,2025,1,2,Agriculture / Cropland,Vegetation,107.447
+2020->2025,2020,2025,1,3,Agriculture / Cropland,Water Bodies,8.129
+2020->2025,2020,2025,1,4,Agriculture / Cropland,Built-up Areas,52.103
+2020->2025,2020,2025,1,5,Agriculture / Cropland,Barren / Open Land,18.259
+2020->2025,2020,2025,2,1,Vegetation,Agriculture / Cropland,91.495
+2020->2025,2020,2025,2,2,Vegetation,Vegetation,363.619
+2020->2025,2020,2025,2,3,Vegetation,Water Bodies,3.186
+2020->2025,2020,2025,2,4,Vegetation,Built-up Areas,29.994
+2020->2025,2020,2025,2,5,Vegetation,Barren / Open Land,1.111
+2020->2025,2020,2025,3,1,Water Bodies,Agriculture / Cropland,14.586
+2020->2025,2020,2025,3,2,Water Bodies,Vegetation,25.065
+2020->2025,2020,2025,3,3,Water Bodies,Water Bodies,26.773
+2020->2025,2020,2025,3,4,Water Bodies,Built-up Areas,4.873
+2020->2025,2020,2025,3,5,Water Bodies,Barren / Open Land,13.703
+2020->2025,2020,2025,4,1,Built-up Areas,Agriculture / Cropland,89.669
+2020->2025,2020,2025,4,2,Built-up Areas,Vegetation,51.516
+2020->2025,2020,2025,4,3,Built-up Areas,Water Bodies,3.14
+2020->2025,2020,2025,4,4,Built-up Areas,Built-up Areas,308.112
+2020->2025,2020,2025,4,5,Built-up Areas,Barren / Open Land,13.711
+2020->2025,2020,2025,5,1,Barren / Open Land,Agriculture / Cropland,18.764
+2020->2025,2020,2025,5,2,Barren / Open Land,Vegetation,2.631
+2020->2025,2020,2025,5,3,Barren / Open Land,Water Bodies,5.419
+2020->2025,2020,2025,5,4,Barren / Open Land,Built-up Areas,19.827
+2020->2025,2020,2025,5,5,Barren / Open Land,Barren / Open Land,25.052
+2020->2026,2020,2026,1,1,Agriculture / Cropland,Agriculture / Cropland,2912.884
+2020->2026,2020,2026,1,2,Agriculture / Cropland,Vegetation,113.28
+2020->2026,2020,2026,1,3,Agriculture / Cropland,Water Bodies,8.063
+2020->2026,2020,2026,1,4,Agriculture / Cropland,Built-up Areas,51.695
+2020->2026,2020,2026,1,5,Agriculture / Cropland,Barren / Open Land,17.887
+2020->2026,2020,2026,2,1,Vegetation,Agriculture / Cropland,89.528
+2020->2026,2020,2026,2,2,Vegetation,Vegetation,365.573
+2020->2026,2020,2026,2,3,Vegetation,Water Bodies,3.275
+2020->2026,2020,2026,2,4,Vegetation,Built-up Areas,29.884
+2020->2026,2020,2026,2,5,Vegetation,Barren / Open Land,1.144
+2020->2026,2020,2026,3,1,Water Bodies,Agriculture / Cropland,14.684
+2020->2026,2020,2026,3,2,Water Bodies,Vegetation,26.905
+2020->2026,2020,2026,3,3,Water Bodies,Water Bodies,27.288
+2020->2026,2020,2026,3,4,Water Bodies,Built-up Areas,3.53
+2020->2026,2020,2026,3,5,Water Bodies,Barren / Open Land,12.577
+2020->2026,2020,2026,4,1,Built-up Areas,Agriculture / Cropland,88.471
+2020->2026,2020,2026,4,2,Built-up Areas,Vegetation,53.004
+2020->2026,2020,2026,4,3,Built-up Areas,Water Bodies,3.407
+2020->2026,2020,2026,4,4,Built-up Areas,Built-up Areas,308.045
+2020->2026,2020,2026,4,5,Built-up Areas,Barren / Open Land,13.22
+2020->2026,2020,2026,5,1,Barren / Open Land,Agriculture / Cropland,19.054
+2020->2026,2020,2026,5,2,Barren / Open Land,Vegetation,3.18
+2020->2026,2020,2026,5,3,Barren / Open Land,Water Bodies,5.655
+2020->2026,2020,2026,5,4,Barren / Open Land,Built-up Areas,19.702
+2020->2026,2020,2026,5,5,Barren / Open Land,Barren / Open Land,24.102
+2021->2025,2021,2025,1,1,Agriculture / Cropland,Agriculture / Cropland,2920.032
+2021->2025,2021,2025,1,2,Agriculture / Cropland,Vegetation,87.476
+2021->2025,2021,2025,1,3,Agriculture / Cropland,Water Bodies,6.549
+2021->2025,2021,2025,1,4,Agriculture / Cropland,Built-up Areas,45.743
+2021->2025,2021,2025,1,5,Agriculture / Cropland,Barren / Open Land,15.322
+2021->2025,2021,2025,2,1,Vegetation,Agriculture / Cropland,104.875
+2021->2025,2021,2025,2,2,Vegetation,Vegetation,398.024
+2021->2025,2021,2025,2,3,Vegetation,Water Bodies,3.746
+2021->2025,2021,2025,2,4,Vegetation,Built-up Areas,25.634
+2021->2025,2021,2025,2,5,Vegetation,Barren / Open Land,0.808
+2021->2025,2021,2025,3,1,Water Bodies,Agriculture / Cropland,10.591
+2021->2025,2021,2025,3,2,Water Bodies,Vegetation,16.32
+2021->2025,2021,2025,3,3,Water Bodies,Water Bodies,27.033
+2021->2025,2021,2025,3,4,Water Bodies,Built-up Areas,4.109
+2021->2025,2021,2025,3,5,Water Bodies,Barren / Open Land,14.051
+2021->2025,2021,2025,4,1,Built-up Areas,Agriculture / Cropland,80.038
+2021->2025,2021,2025,4,2,Built-up Areas,Vegetation,45.505
+2021->2025,2021,2025,4,3,Built-up Areas,Water Bodies,2.529
+2021->2025,2021,2025,4,4,Built-up Areas,Built-up Areas,319.092
+2021->2025,2021,2025,4,5,Built-up Areas,Barren / Open Land,12.091
+2021->2025,2021,2025,5,1,Barren / Open Land,Agriculture / Cropland,16.849
+2021->2025,2021,2025,5,2,Barren / Open Land,Vegetation,2.954
+2021->2025,2021,2025,5,3,Barren / Open Land,Water Bodies,6.789
+2021->2025,2021,2025,5,4,Barren / Open Land,Built-up Areas,20.33
+2021->2025,2021,2025,5,5,Barren / Open Land,Barren / Open Land,29.565
+2019->2026,2019,2026,1,1,Agriculture / Cropland,Agriculture / Cropland,2910.764
+2019->2026,2019,2026,1,2,Agriculture / Cropland,Vegetation,120.003
+2019->2026,2019,2026,1,3,Agriculture / Cropland,Water Bodies,8.11
+2019->2026,2019,2026,1,4,Agriculture / Cropland,Built-up Areas,52.556
+2019->2026,2019,2026,1,5,Agriculture / Cropland,Barren / Open Land,17.542
+2019->2026,2019,2026,2,1,Vegetation,Agriculture / Cropland,81.325
+2019->2026,2019,2026,2,2,Vegetation,Vegetation,356.741
+2019->2026,2019,2026,2,3,Vegetation,Water Bodies,3.098
+2019->2026,2019,2026,2,4,Vegetation,Built-up Areas,28.059
+2019->2026,2019,2026,2,5,Vegetation,Barren / Open Land,1.167
+2019->2026,2019,2026,3,1,Water Bodies,Agriculture / Cropland,14.647
+2019->2026,2019,2026,3,2,Water Bodies,Vegetation,26.001
+2019->2026,2019,2026,3,3,Water Bodies,Water Bodies,27.008
+2019->2026,2019,2026,3,4,Water Bodies,Built-up Areas,3.47
+2019->2026,2019,2026,3,5,Water Bodies,Barren / Open Land,12.334
+2019->2026,2019,2026,4,1,Built-up Areas,Agriculture / Cropland,92.778
+2019->2026,2019,2026,4,2,Built-up Areas,Vegetation,55.186
+2019->2026,2019,2026,4,3,Built-up Areas,Water Bodies,3.891
+2019->2026,2019,2026,4,4,Built-up Areas,Built-up Areas,307.896
+2019->2026,2019,2026,4,5,Built-up Areas,Barren / Open Land,13.7
+2019->2026,2019,2026,5,1,Barren / Open Land,Agriculture / Cropland,25.106
+2019->2026,2019,2026,5,2,Barren / Open Land,Vegetation,4.011
+2019->2026,2019,2026,5,3,Barren / Open Land,Water Bodies,5.583
+2019->2026,2019,2026,5,4,Barren / Open Land,Built-up Areas,20.874
+2019->2026,2019,2026,5,5,Barren / Open Land,Barren / Open Land,24.187
