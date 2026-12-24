@@ -1,0 +1,6 @@
+,To_1_Agriculture,To_2_Vegetation,To_3_Water,To_4_Built-up,To_5_Barren
+From_1_Agriculture,2920.032,87.476,6.549,45.743,15.322
+From_2_Vegetation,104.875,398.024,3.746,25.634,0.808
+From_3_Water,10.591,16.32,27.033,4.109,14.051
+From_4_Built-up,80.038,45.505,2.529,319.092,12.091
+From_5_Barren,16.849,2.954,6.789,20.33,29.565

@@ -1,0 +1,6 @@
+class_id,class_name,area_2020_km2,area_2025_km2,persistence_km2,loss_km2,gain_km2,net_change_km2,net_change_pct,swap_km2,total_change_km2
+1,Agriculture / Cropland,3103.81,3132.38,2917.87,185.94,214.51,28.57,0.92,371.88,400.45
+2,Vegetation,489.4,550.28,363.62,125.79,186.66,60.87,12.44,251.57,312.44
+3,Water Bodies,85.0,46.65,26.77,58.23,19.87,-38.35,-45.12,39.75,78.1
+4,Built-up Areas,466.15,414.91,308.11,158.04,106.8,-51.24,-10.99,213.59,264.83
+5,Barren / Open Land,71.69,71.84,25.05,46.64,46.79,0.14,0.2,93.28,93.43

@@ -1,0 +1,5 @@
+jrc_code,regime,area_km2
+3,Permanent Water (JRC occ 80-100%),0.01
+2,Seasonal Inundation (JRC occ 20-79%),42.17
+1,Ephemeral Floodplain / Sandbar (JRC occ 1-19%),125.96
+0,Non-Water (JRC occ 0%),4047.9
