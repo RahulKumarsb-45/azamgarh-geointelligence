@@ -1,0 +1,74 @@
+# AZAMGARH GEOINTELLIGENCE — Study Area Configuration (Phase 2 Verified)
+
+project:
+  name: "AZAMGARH GEOINTELLIGENCE"
+  phase: 2
+  verification_date: "2026-12-24"
+
+study_area:
+  district_name: "Azamgarh"
+  state_name: "Uttar Pradesh"
+  country_name: "India"
+  census_2011_district_code: "191"
+  census_2011_state_code: "09"
+  lgd_district_code: "123"
+  official_reference_area_km2: 4054.0  # azamgarh.nic.in / District Census Handbook 2011
+  official_tehsils: 8
+  official_blocks: 22
+  census_2011_population: 4613913
+
+selected_working_boundary:
+  key: "OpenStreetMap_Nominatim_ODbL"
+  osm_type: "relation"
+  osm_id: 1959868
+  license: "ODbL 1.0 (OpenStreetMap contributors)"
+  file_epsg4326: "data/boundaries/verified_boundary_files/azamgarh_verified_boundary_epsg4326.geojson"
+  file_epsg32644: "data/boundaries/verified_boundary_files/azamgarh_verified_boundary_epsg32644.geojson"
+  file_gpkg: "data/boundaries/verified_boundary_files/azamgarh_verified_boundary_epsg32644.gpkg"
+  original_preserved: "data/boundaries/original_boundary_files/osm_azamgarh_district_original.geojson"
+  vertex_count: 6493
+  geometry_valid: true
+  area_geodesic_wgs84_km2: 4214.801
+  area_epsg32644_km2: 4215.917
+  area_epsg6933_km2: 4214.801
+  utm44n_distortion_vs_geodesic_pct: 0.02646
+  diff_from_4054_km2: 160.801
+  diff_from_4054_pct: 3.966
+  authoritative_replacement_note: >-
+    Working verified boundary chosen on vertex fidelity (6,493), topology validity,
+    and cross-dataset consensus (IoU=0.98236 vs Census-2011 mirror; IoU=0.94752 vs
+    geoBoundaries LGD). NOT chosen for closeness to 4,054 km2. Replace or cross-check
+    with official Survey of India ABDB shapefile once manually downloaded from
+    onlinemaps.surveyofindia.gov.in and GEE FAO/GAUL/2015 & 2025 once EE Project ID
+    is registered.
+
+crs:
+  geographic: "EPSG:4326"
+  metric_analysis: "EPSG:32644"  # WGS 84 / UTM Zone 44N (78E-84E; district lon 82.66-83.47E)
+  equal_area_check: "EPSG:6933"  # WGS 84 / NSIDC EASE-Grid 2.0 Global (distortion QA check)
+  utm44n_suitable: true
+
+bounding_box_epsg4326:
+  lon_min: 82.66486
+  lat_min: 25.63586
+  lon_max: 83.46829
+  lat_max: 26.41176
+  centroid_lon: 83.06730
+  centroid_lat: 26.04550
+
+lulc_schema:
+  - id: 1
+    name: "Agriculture / Cropland"
+    color: "#E6C453"
+  - id: 2
+    name: "Vegetation"
+    color: "#238B57"
+  - id: 3
+    name: "Water Bodies"
+    color: "#2585D8"
+  - id: 4
+    name: "Built-up Areas"
+    color: "#D95F59"
+  - id: 5
+    name: "Barren / Open Land"
+    color: "#C7A27C"

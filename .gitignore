@@ -1,0 +1,37 @@
+# Python & environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Secrets & Earth Engine credentials (NEVER COMMIT!)
+.env
+.env.*
+!.env.example
+**/.streamlit/secrets.toml
+**/secrets.toml
+*credentials*
+*service_account*.json
+client_secret*.json
+*.pem
+*.key
+*.p12
+*.pfx
+*.token
+.config/earthengine/
+**/earthengine/credentials
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary outputs
+*.tmp
+*.log
+*.bak
+edge_qa_*/

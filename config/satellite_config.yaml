@@ -1,0 +1,71 @@
+# AZAMGARH GEOINTELLIGENCE — Satellite Data Configuration (Phase 2)
+
+earth_engine:
+  credential_file_present: true
+  project_id_configured: true
+  project_id: "azamgarh-lulc"
+  status: "VERIFIED_READY"
+  note: >-
+    Verified live via earthengine set_project azamgarh-lulc and
+    src/gee/inventory_gee.py. Both COPERNICUS/S2_SR_HARMONIZED and
+    GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED (cs, cs_cdf) return 3,702 / 3,702
+    (100%) linked scenes across 2019-01-01 to 2026-12-23 UTC with all required
+    bands present.
+
+primary_dataset:
+  gee_collection_id: "COPERNICUS/S2_SR_HARMONIZED"
+  stac_inventory_mirror: "https://earth-search.aws.element84.com/v1/search (sentinel-2-l2a)"
+  spatial_resolution_m: 10
+  reflectance_scale_factor: 0.0001
+  pb_0400_offset_note: >-
+    ESA introduced +1000 DN offset on 2022-01-25 (Processing Baseline >= 04.00).
+    COPERNICUS/S2_SR_HARMONIZED already subtracts 1000 DN automatically; DO NOT
+    subtract 1000 manually when scaling in GEE.
+  sentinel_2c_note: >-
+    Sentinel-2C launched 2024-09-05 and replaced Sentinel-2A operationally on
+    2025-01-21. Monitor red-edge band B5 minor spectral response function (SRF)
+    differences during Phase 3-6 cross-year consistency checks.
+
+cloud_masking:
+  gee_collection_id: "GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED"
+  primary_band: "cs_cdf"
+  alternative_band: "cs"
+  recommended_initial_threshold: 0.60  # Tune per season in Phase 3
+  verification_status: "VERIFIED_LIVE_3702_OF_3702_LINKED"
+
+timeline:
+  historical_years: [2019, 2020, 2021, 2022, 2023, 2024, 2025]
+  present_year: 2026
+  future_predicted_years: [2027, 2028, 2029, 2030]
+
+seasons:
+  rabi_winter:
+    label: "Rabi / Winter (Jan-Mar)"
+    start_mmdd: "01-01"
+    end_mmdd: "03-31"
+  zaid_premonsoon:
+    label: "Zaid / Pre-Monsoon (Apr-Jun)"
+    start_mmdd: "04-01"
+    end_mmdd: "06-30"
+  monsoon_kharif:
+    label: "Monsoon / Kharif (Jul-Sep)"
+    start_mmdd: "07-01"
+    end_mmdd: "09-30"
+  post_monsoon:
+    label: "Post-Monsoon (Oct-Dec)"
+    start_mmdd: "10-01"
+    end_mmdd: "12-31"
+
+required_bands:
+  - B2   # Blue (10m)
+  - B3   # Green (10m)
+  - B4   # Red (10m)
+  - B5   # Red Edge 1 (20m)
+  - B6   # Red Edge 2 (20m)
+  - B7   # Red Edge 3 (20m)
+  - B8   # NIR (10m)
+  - B8A  # NIR Narrow (20m)
+  - B11  # SWIR 1 (20m)
+  - B12  # SWIR 2 (20m)
+
+target_crs: "EPSG:32644"
