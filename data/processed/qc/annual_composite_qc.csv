@@ -1,0 +1,9 @@
+year,first_date_utc,latest_date_utc,partial_year,cs_cdf_threshold,scene_count,valid_pixels,total_aoi_pixels,valid_pixel_pct,nodata_pct,mean_valid_seasons_per_pixel,composite_method,crs
+2019,2019-01-01,2019-12-30,NO,0.6,440,67454,67445,100.01,-0.01,3.933,balanced_4_season_median,EPSG:32644
+2020,2020-01-01,2020-12-31,NO,0.6,443,67454,67445,100.01,-0.01,3.918,balanced_4_season_median,EPSG:32644
+2021,2021-01-03,2021-12-31,NO,0.6,441,67454,67445,100.01,-0.01,3.934,balanced_4_season_median,EPSG:32644
+2022,2022-01-03,2022-12-31,NO,0.6,441,67454,67445,100.01,-0.01,3.934,balanced_4_season_median,EPSG:32644
+2023,2023-01-03,2023-12-31,NO,0.6,440,67454,67445,100.01,-0.01,3.934,balanced_4_season_median,EPSG:32644
+2024,2024-01-03,2024-12-30,NO,0.6,448,67454,67445,100.01,-0.01,3.932,balanced_4_season_median,EPSG:32644
+2025,2025-01-02,2025-12-30,NO,0.6,524,67454,67445,100.01,-0.01,3.934,balanced_4_season_median,EPSG:32644
+2026,2026-01-02,2026-12-23,YES (thru 2026-12-23),0.6,525,67454,67445,100.01,-0.01,3.934,balanced_4_season_median,EPSG:32644
