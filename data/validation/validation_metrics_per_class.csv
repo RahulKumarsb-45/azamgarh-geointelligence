@@ -1,0 +1,16 @@
+evaluation,class_id,class_name,support_val_n,producers_accuracy_pct,users_accuracy_pct,f1_score
+2021_val_sklearn_rf,1,Agriculture / Cropland,250,93.2,91.37,0.9228
+2021_val_sklearn_rf,2,Vegetation,250,92.4,92.03,0.9222
+2021_val_sklearn_rf,3,Water Bodies,250,97.2,97.98,0.9759
+2021_val_sklearn_rf,4,Built-up Areas,250,91.2,93.83,0.9249
+2021_val_sklearn_rf,5,Barren / Open Land,250,97.2,96.05,0.9662
+2020_transfer_val_sklearn_rf,1,Agriculture / Cropland,200,94.5,90.0,0.922
+2020_transfer_val_sklearn_rf,2,Vegetation,200,98.5,92.06,0.9517
+2020_transfer_val_sklearn_rf,3,Water Bodies,200,96.5,96.02,0.9626
+2020_transfer_val_sklearn_rf,4,Built-up Areas,200,87.5,89.74,0.8861
+2020_transfer_val_sklearn_rf,5,Barren / Open Land,200,81.5,90.56,0.8579
+2021_val_gee_smilerf_10m,1,Agriculture / Cropland,250,93.2,91.37,0.9228
+2021_val_gee_smilerf_10m,2,Vegetation,250,92.4,92.03,0.9222
+2021_val_gee_smilerf_10m,3,Water Bodies,250,97.6,97.99,0.978
+2021_val_gee_smilerf_10m,4,Built-up Areas,250,91.6,93.09,0.9234
+2021_val_gee_smilerf_10m,5,Barren / Open Land,250,96.4,96.79,0.9659

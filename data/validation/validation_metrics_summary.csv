@@ -1,0 +1,4 @@
+evaluation,n_samples,overall_accuracy_pct,macro_f1,cohens_kappa,overall_agreement,total_disagreement,quantity_disagreement,allocation_disagreement
+2021_val_sklearn_rf,1250,94.24,0.9424,0.928,0.9424,0.0576,0.0072,0.0504
+2020_transfer_val_sklearn_rf,1000,91.7,0.916,0.8962,0.917,0.083,0.025,0.058
+2021_val_gee_smilerf_10m,1250,94.24,0.9424,0.928,0.9424,0.0576,0.0048,0.0528

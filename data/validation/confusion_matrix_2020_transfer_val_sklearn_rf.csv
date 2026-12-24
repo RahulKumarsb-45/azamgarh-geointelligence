@@ -1,0 +1,6 @@
+,Pred_1_Agriculture,Pred_2_Vegetation,Pred_3_Water,Pred_4_Built-up,Pred_5_Barren
+Ref_1_Agriculture,189,8,0,1,2
+Ref_2_Vegetation,2,197,0,1,0
+Ref_3_Water,0,1,193,1,5
+Ref_4_Built-up,7,8,0,175,10
+Ref_5_Barren,12,0,8,17,163
