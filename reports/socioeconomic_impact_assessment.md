@@ -1,0 +1,29 @@
+# Socio-Economic Impact Synthesis — Azamgarh District (Phase 9)
+
+**Project:** AZAMGARH GEOINTELLIGENCE  
+**Strict Integrity Notice:** **ZERO household income, wage, land-price, employment, debt, migration, or population numbers have been invented.** All socio-economic findings below come strictly from **verified published survey/research literature** or are clearly labeled as **evidence-bounded interpretations / hypotheses**.
+
+---
+
+## 1. Evidence-Separation Matrix
+
+| Dimension | **(A) Satellite Observations (`2019–2026*`)** | **(B) Published Research / Survey Evidence** | **(C) Interpretations & Hypotheses (Unmeasured Here)** |
+|---|---|---|---|
+| **Farmers & Livelihoods** | Core cropland persisted (`94.0%`, `2020→2025`); elevated `Agri→Built` (`1.34–1.81%`) inside `0–5 km` expressway rings. | **`REF-05`** (*Yadav, Kheraj & Kuzur, 2025*, `n = 330` household survey, DOI `10.9734/ajgr/2025/v8i3275`, *ScienceDomain caveat*): loss/degradation of cultivable land disrupted farm livelihoods; declines reported in livestock ownership; one-time compensation often did not sustain long-term income stability. | Small/marginal cultivators and landless agricultural workers face higher transition vulnerability than large landowners. *(Unverified without disaggregated PDF tables / Census data.)* |
+| **Agroforestry & Income Diversification** | Inland Vegetation (`JRC = 0%`) expanded `361.6 → 416.3 km²` (`100 m`, `2020→2026*`). | **`REF-06`** (*Kaushal et al., 2023*, DOI `10.9734/ijecc/2023/v13i61846`, Palhani, Bilariyaganj, Mehnagar & Jahanaganj blocks): documents >10 yr farming/agroforestry experience and risk orientation among adopters. **`REF-07`** (*The Pharma Innovation*, 2023, non-Scopus / no DOI — caveat) studies agroforestry economics. | Tree-crop diversification may buffer farm-income shocks against rainfall variability and input inflation — requires verified profitability data before claiming ROI. |
+| **Rural Settlements** | **`9,855` Built-up patches** (`100 m`, `2026*`, mean `3.78 ha`); `88.98%` of cropland within `500 m` of Built-up pixels. | Secondary/investigative reporting (*The Wire*, *Land Conflict Watch* — **flagged non-journal context**) notes compensation disputes among *sarkari patta* holders and tensions over separate proposed airport expansion. | Dispersed rural *purva* morphology complicates centralized water/sewer/waste infrastructure while facilitating low-footprint village infill. |
+| **Urban Development & Health** | Azamgarh City forms the largest contiguous Built-up patch (`16.0 km²`, `100 m`, `LPI = 0.377%`). | **`REF-03`** (*Ajmal et al., 2026*, *Discover Cities*, DOI `10.1007/s44327-026-00315-y`): urban green-space shifts linked to NDVI/LST externalities in Azamgarh City. **`REF-02`** (*Ajmal & Jamal, 2023*, Springer book chapter, DOI `10.1007/978-3-031-21587-2_25`): 5/9 poor WQI samples linked to urban LULC. **`NEW-01`** (*Ajmal et al., 2022*, Springer, DOI `10.1007/s40808-021-01237-x`): waterborne-disease GIS vulnerability zones. **`NEW-07`** (Springer book chapter, 2020): low-income neighborhood health risks. | Rapid peri-urban densification without drainage and green-space zoning could compound localized heat stress and waterborne health risk in low-income wards. |
+| **Infrastructure & Connectivity** | Purvanchal Expressway `0–500 m` Built-up **`+7.92 pp`** (`DiD +9.49 pp`); optical `ΔNDBI` elevated across `500 m–5 km` (`+0.0134` to `+0.0193`). | **UPEIDA** agency records: 340.824 km 6-lane Purvanchal Expressway + **Salarpur** junction with Gorakhpur Link Expressway; initial proposed footprint `>1,000 ha` in Azamgarh. | Improved travel times to Lucknow/Ghazipur/Gorakhpur *may* expand market access for perishable agricultural produce, logistics, and wayside trade *(unmeasured empirically here)*. |
+| **Employment & Economy** | **CANNOT be measured from Sentinel-2 imagery.** | **`REF-05`** (`n = 330` survey): documents occupational shifts from farming toward unorganized labor, construction work, small businesses, and out-migration following land acquisition. | Formal vs informal employment outcomes along expressway nodes depend heavily on targeted skill training, land-use planning, and local SME credit access. |
+
+---
+
+## 2. Historical & Institutional Land-Use Context **[LIT]**
+- **Pre-2019 historical baseline (`REF-01`):** Kumar & Tiwari (**2017**, *National Geographical Journal of India*, Vol. 63(3), pp. 39–50; out of 2019–2026 window) document long-term secondary land-use patterns (`1995–2014`) in Azamgarh District *(PDF missing; no numbers extrapolated here)*.
+- **Groundwater governance (`REF-12`):** CGWB **Azamgarh Groundwater Management Plan (NAQUIM, 2022)** provides the official hydrogeological basis for balancing irrigation demand and recharge *(PDF pending inspection)*.
+- **Air quality (`NEW-02`):** Ansari & Quaff (2025, *Theor. Appl. Climatol.*, DOI `10.1007/s00704-024-05304-y`) demonstrate station-based AQI monitoring/modeling for Azamgarh.
+
+## 3. Crucial Methodological & Ethical Disclosure
+1. **No satellite proof of income/livelihoods:** Satellite imagery reveals **physical land cover only** (`Agri`, `Veg`, `Water`, `Built-up`, `Barren`). All social disruption, occupational shift, and migration statements rely **exclusively** on `REF-05` survey evidence.
+2. **Data gaps blocking quantitative economics:** Missing full PDFs for `REF-05` (exact village sample tables), `REF-07` (agroforestry cost-benefit), `REF-12` (block-wise groundwater stage), and lack of local district Census 2021+ / District Statistical Handbook / UPEIDA final compensation ledgers prevent reporting numeric income, employment, or land-price statistics.
+3. **Separate projects cleanly:** Public discourse around **Azamgarh Airport expansion** and **ADA Master Plan 2031** must not be conflated with Purvanchal Expressway survey impacts.
