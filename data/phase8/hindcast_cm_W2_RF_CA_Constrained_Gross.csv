@@ -1,0 +1,6 @@
+,Pred_1_Agriculture,Pred_2_Vegetation,Pred_3_Water,Pred_4_Built-up,Pred_5_Barren
+Obs_1_Agriculture,3155.64,73.75,4.1,85.87,6.87
+Obs_2_Vegetation,61.19,356.87,4.04,29.45,0.91
+Obs_3_Water,3.89,2.89,23.06,1.91,3.87
+Obs_4_Built-up,31.71,17.04,1.22,315.72,8.1
+Obs_5_Barren,5.57,0.33,10.81,8.14,28.02

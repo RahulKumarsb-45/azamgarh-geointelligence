@@ -1,0 +1,13 @@
+scenario,year,horizon_yr,mean_ensemble_entropy,mean_agreement_pct,uncertain_area_agree_lt80_km2,uncertain_area_pct
+BAU,2027,1,0.00253,99.84,9.45,0.22
+BAU,2028,2,0.00401,99.75,14.37,0.34
+BAU,2029,3,0.00521,99.68,18.41,0.43
+BAU,2030,4,0.00639,99.6,23.72,0.56
+Development,2027,1,0.00269,99.82,12.17,0.29
+Development,2028,2,0.00434,99.7,21.2,0.5
+Development,2029,3,0.00574,99.61,28.5,0.67
+Development,2030,4,0.00712,99.51,34.98,0.82
+Conservation,2027,1,0.00209,99.85,11.57,0.27
+Conservation,2028,2,0.00294,99.8,14.76,0.35
+Conservation,2029,3,0.00373,99.75,18.96,0.45
+Conservation,2030,4,0.0046,99.68,23.95,0.56

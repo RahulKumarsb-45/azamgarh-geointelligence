@@ -1,0 +1,15 @@
+driver,importance
+dist_built_m,0.1835
+dist_veg_m,0.17951
+nb5_barren,0.10415
+dist_water_m,0.08948
+jrc_occ,0.0762
+nb5_agri,0.06066
+nb5_water,0.04849
+dist_purv_m,0.04616
+nb5_veg,0.04336
+dist_glink_m,0.04186
+nb5_built,0.04041
+dist_city_m,0.03891
+elev_m,0.02419
+slope_deg,0.02313
