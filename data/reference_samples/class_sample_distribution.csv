@@ -1,0 +1,6 @@
+class_id,class_name,train_2021_n,train_2021_unique_blocks,val_2021_n,val_2021_unique_blocks,val_2020_transfer_n,mean_dw_max_prob_2021,mean_jrc_gsw_occ_2021
+1,Agriculture / Cropland,500,135,250,61,200,0.3177,0.13
+2,Vegetation,500,127,250,57,200,0.2997,0.14
+3,Water Bodies,500,65,250,34,200,0.5268,20.91
+4,Built-up Areas,500,130,250,54,200,0.4223,0.0
+5,Barren / Open Land,500,60,250,20,200,0.3526,10.27
