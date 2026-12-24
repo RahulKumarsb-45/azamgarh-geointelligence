@@ -1,0 +1,18 @@
+check_name,status,details
+Authoritative Archive Queried,PASS,"ESA Copernicus Data Space Ecosystem (CDSE) OData v1 — Collection SENTINEL-2, productType S2MSI2A (exact upstream of GEE COPERNICUS/S2_SR_HARMONIZED)"
+Total Catalog Records (2019-2026),PASS,3705
+Unique Deduplicated Tile+Date+Platform Scenes,PASS,3670
+Reprocessed / Duplicate Tile+Date+Platform Records,INFO,35 records (handled by keeping latest processing baseline in yearly/monthly summaries)
+Exact Duplicate Product UUIDs,PASS,0
+Invalid Scene Footprint Geometries,PASS,0
+Missing/Zero Product Size Flag,PASS,0
+Unique MGRS Tiles Covering Azamgarh,INFO,44RPP;44RPQ;44RQP;44RQQ
+Unique Relative Orbits,INFO,019;119
+Unique Processing Baselines Observed,INFO,03.01;04.00;05.00;05.10;05.11;05.12;05.13
+PB >= 04.00 Era Unique Scenes (offset +1000 handled automatically by GEE _HARMONIZED),INFO,3666
+Sentinel-2A / 2B / 2C Unique Scenes,INFO,S2A=1510; S2B=1734; S2C=426
+Actual 2026 Latest Acquisition Date (UTC),INFO,2026-12-23
+Months With Zero Clear Scenes (CC < 30%),WARNING,2019-08;2019-09;2021-08;2023-07;2024-07
+Months With Zero Total Scenes,PASS,None
+Band-Level Completeness Audit (GEE Asset Bands),PASS,"Verified on Sentinel-2C PB 05.13 scene 20261103T050951_20261103T051737_T44RPP: B2,B3,B4,B5,B6,B7,B8,B8A,B11,B12,cs,cs_cdf all present (0 missing); B4_min=132 confirms _HARMONIZED already removed +1000 offset."
+"Cloud Score+ (GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED, cs_cdf)",PASS,"Verified live via GEE project azamgarh-lulc: 3,702 / 3,702 scenes (100.0%) linked with cs_cdf (sample scene cs_cdf range 0.494-0.867, mean 0.834)."
