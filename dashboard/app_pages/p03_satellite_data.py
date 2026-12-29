@@ -5,7 +5,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from utils.charts import apply_dark_layout
+from utils.charts import apply_light_layout
 from utils.config import CUTOFF_2026_UTC, THEME_AMBER, THEME_EMERALD, THEME_SKY, THEME_TEAL
 from utils.data_loader import load_csv
 
@@ -40,7 +40,7 @@ with c1:
         fig = go.Figure()
         for col, lbl, clr in [("s2a_scenes", "Sentinel-2A", THEME_SKY), ("s2b_scenes", "Sentinel-2B", THEME_EMERALD), ("s2c_scenes", "Sentinel-2C", THEME_AMBER)]:
             fig.add_trace(go.Bar(x=yr_df["year"], y=yr_df[col], name=lbl, marker_color=clr))
-        apply_dark_layout(fig, barmode="stack", height=350, yaxis_title="Unique scenes", xaxis_title="Year")
+        apply_light_layout(fig, barmode="stack", height=350, yaxis_title="Unique scenes", xaxis_title="Year")
         st.plotly_chart(fig, width="stretch")
 
 with c2:
@@ -54,7 +54,7 @@ with c2:
             text_auto=True,
             aspect="auto",
         )
-        apply_dark_layout(fig2, height=350)
+        apply_light_layout(fig2, height=350)
         st.plotly_chart(fig2, width="stretch")
 
 st.divider()

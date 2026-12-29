@@ -32,7 +32,7 @@ st.divider()
 col_map, col_ctrl = st.columns([1.85, 1.0], gap="medium")
 with col_ctrl:
     st.subheader("Vector layers")
-    base = st.segmented_control("Basemap", ["Esri Dark Gray", "Satellite", "OSM"], default="Esri Dark Gray", key="sa_base")
+    base = st.segmented_control("Basemap", ["Light Canvas", "Satellite", "OSM"], default="Light Canvas", key="sa_base")
     show_bnd = st.toggle("District boundary (OSM)", value=True, key="sa_bnd")
     show_exp = st.toggle("Expressway centerlines", value=True, key="sa_exp")
     show_rings = st.toggle("Purvanchal buffer rings (0–5 km)", value=True, key="sa_rings")
@@ -49,7 +49,7 @@ with col_ctrl:
         )
 
 with col_map:
-    m = create_base_map(zoom=10, height_tiles=base or "Esri Dark Gray")
+    m = create_base_map(zoom=10, height_tiles=base or "Light Canvas")
     add_boundary_and_expressways(m, show_boundary=show_bnd, show_expressways=show_exp, show_rings=show_rings)
     folium.Marker(
         location=[26.0686, 83.1836],

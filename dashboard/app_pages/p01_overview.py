@@ -6,7 +6,7 @@ import plotly.graph_objects as go
 import streamlit as st
 from streamlit_folium import st_folium
 
-from utils.charts import apply_dark_layout
+from utils.charts import apply_light_layout
 from utils.config import (
     CLASS_IDS,
     CUTOFF_2026_UTC,
@@ -92,7 +92,7 @@ with side_col:
                     c_a, c_b = st.columns([1.6, 1.0])
                     c_a.markdown(
                         f"<span style='display:inline-block;width:10px;height:10px;border-radius:3px;"
-                        f"background:{info['color']};margin-right:6px;'></span>**{info['short']}**",
+                        f"background:{info['color']};border:1px solid rgba(15,23,42,0.18);margin-right:6px;'></span>**{info['short']}**",
                         unsafe_allow_html=True,
                     )
                     c_b.markdown(f"**{val:,.1f} km²** (`{pct:.1f}%`)")
@@ -132,7 +132,7 @@ with c1:
                 )
             )
         fig.add_vline(x=2026, line_dash="dot", line_color=THEME_AMBER)
-        apply_dark_layout(fig, height=340, yaxis_title="Area (km²)", xaxis_title="Year (2026* = partial)")
+        apply_light_layout(fig, height=340, yaxis_title="Area (km²)", xaxis_title="Year (2026* = partial)")
         st.plotly_chart(fig, width="stretch")
     else:
         st.info("Filtered area summary table not available.", title="No data")
@@ -142,7 +142,7 @@ with c2:
     if not p8_area.empty:
         s30 = p8_area[(p8_area["year"] == 2030) & (p8_area["class_id"] == 4)]
         fig2 = go.Figure()
-        colors = {"BAU": THEME_EMERALD, "Development": "#F43F5E", "Conservation": THEME_SKY}
+        colors = {"BAU": THEME_EMERALD, "Development": "#E11D48", "Conservation": THEME_SKY}
         for _, r in s30.iterrows():
             sc = str(r["scenario"])
             fig2.add_trace(
@@ -153,9 +153,10 @@ with c2:
                     marker_color=colors.get(sc, THEME_EMERALD),
                     text=[f"{float(r['delta_vs_2026_km2']):+.1f} km²"],
                     textposition="outside",
+                    textfont=dict(color="#0F172A", size=11),
                 )
             )
-        apply_dark_layout(fig2, height=340, title="Built-up Δ vs 2026* (km², exploratory)", yaxis_title="Δ km²", showlegend=False)
+        apply_light_layout(fig2, height=340, title="Built-up Δ vs 2026* (km², exploratory)", yaxis_title="Δ km²", showlegend=False)
         fig2.update_yaxes(range=[0, 44])
         st.plotly_chart(fig2, width="stretch")
         st.caption("Exploratory scenarios only (Phase 8 `FoM = 2.04%–3.49%`; `Persistence` led OA/F1/κ).")

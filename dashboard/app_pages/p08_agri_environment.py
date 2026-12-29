@@ -6,7 +6,7 @@ import plotly.graph_objects as go
 import streamlit as st
 from streamlit_folium import st_folium
 
-from utils.charts import apply_dark_layout
+from utils.charts import apply_light_layout
 from utils.config import THEME_AMBER, THEME_EMERALD, THEME_ROSE, THEME_SKY, THEME_TEAL
 from utils.data_loader import load_continuous_overlay_png, load_csv
 from utils.maps import add_boundary_and_expressways, add_raster_overlay, create_base_map
@@ -51,9 +51,10 @@ with tab_a:
                     marker_color=["#238B57", "#E6C453", "#F59E0B", "#D95F59"],
                     text=[f"{v:.0f} km²" for v in vuln_t["cropland_2026_km2"]],
                     textposition="outside",
+                    textfont=dict(color="#0F172A", size=11),
                 )
             )
-            apply_dark_layout(fig, title="2026* cropland by exposure tier (100 m)", height=310, yaxis_title="Area (km²)")
+            apply_light_layout(fig, title="2026* cropland by exposure tier (100 m)", height=310, yaxis_title="Area (km²)")
             fig.update_yaxes(range=[0, 2650])
             st.plotly_chart(fig, width="stretch")
             st.dataframe(vuln_t, width="stretch", hide_index=True, alt="Cropland exposure tiers")
@@ -70,15 +71,15 @@ with tab_w:
             fig.add_trace(go.Scatter(x=water_df["year"], y=water_df["rf_filt_water_km2"], mode="lines+markers", name="RF Filtered (10 m)", line=dict(color="#2585D8", width=2.5)))
             fig.add_trace(go.Scatter(x=water_df["year"], y=water_df["dw_annual_mode_water_km2"], mode="lines+markers", name="Dynamic World V1", line=dict(color=THEME_SKY, dash="dash")))
             fig.add_trace(go.Scatter(x=water_df["year"], y=water_df["mndwi_med_gt0_km2"], mode="lines+markers", name="S2 MNDWI > 0", line=dict(color=THEME_TEAL, dash="dot")))
-            fig.add_hline(y=42.17, line_dash="dot", line_color=THEME_AMBER, annotation_text="JRC Seasonal 42.2 km²")
-            apply_dark_layout(fig, title="Independent water verification (2019–2026*)", height=360, yaxis_title="Area (km²)")
+            fig.add_hline(y=42.17, line_dash="dot", line_color=THEME_AMBER, annotation_text="JRC Seasonal 42.2 km²", annotation_font_color="#B45309")
+            apply_light_layout(fig, title="Independent water verification (2019–2026*)", height=360, yaxis_title="Area (km²)")
             st.plotly_chart(fig, width="stretch")
     with c2:
         if not veg_df.empty:
             fig2 = go.Figure()
             fig2.add_trace(go.Bar(x=veg_df["year"], y=veg_df["veg_inland_agroforestry_km2"], name="Inland agroforestry (JRC=0%)", marker_color="#238B57"))
             fig2.add_trace(go.Bar(x=veg_df["year"], y=veg_df["veg_riparian_floodplain_km2"], name="Riparian/floodplain (JRC>0%)", marker_color=THEME_TEAL))
-            apply_dark_layout(fig2, title="Riparian vs inland vegetation (100 m)", barmode="stack", height=360, yaxis_title="Area (km²)")
+            apply_light_layout(fig2, title="Riparian vs inland vegetation (100 m)", barmode="stack", height=360, yaxis_title="Area (km²)")
             st.plotly_chart(fig2, width="stretch")
 
 with tab_e:
@@ -94,7 +95,7 @@ with tab_e:
             fig = go.Figure()
             for col, lbl, clr in [("d_NDVI", "ΔNDVI", "#238B57"), ("d_MNDWI", "ΔMNDWI", "#2585D8"), ("d_NDBI", "ΔNDBI", "#D95F59"), ("d_BSI", "ΔBSI", "#C7A27C")]:
                 fig.add_trace(go.Bar(x=x_r, y=spec_df[col], name=lbl, marker_color=clr))
-            apply_dark_layout(fig, title="Pure optical S2 index change (2020→2025, zero ML)", barmode="group", height=360, yaxis_title="Δ Index")
+            apply_light_layout(fig, title="Pure optical S2 index change (2020→2025, zero ML)", barmode="group", height=360, yaxis_title="Δ Index")
             st.plotly_chart(fig, width="stretch")
     with e2:
         if not exp_df.empty:
@@ -105,7 +106,7 @@ with tab_e:
             fig2.add_trace(go.Bar(x=x_e, y=exp_df["barren_to_built_rate_pct"], name="Barren→Built (%)", marker_color="#C7A27C"))
             fig2.add_trace(go.Bar(x=x_e, y=exp_df["agri_to_built_rate_pct"], name="Agri→Built (%)", marker_color="#E6C453"))
             fig2.add_trace(go.Bar(x=x_e, y=did, name="Net Built DiD (pp)", marker_color="#D95F59"))
-            apply_dark_layout(fig2, title="Native 10 m corridor conversion rates (2020→2025)", barmode="group", height=360, yaxis_title="% / pp")
+            apply_light_layout(fig2, title="Native 10 m corridor conversion rates (2020→2025)", barmode="group", height=360, yaxis_title="% / pp")
             st.plotly_chart(fig2, width="stretch")
     if not exp_df.empty:
         st.dataframe(exp_df[["ring_label", "ring_area_km2", "built_2020_pct", "built_2025_pct", "built_net_delta_pp_20_25", "barren_to_built_rate_pct", "agri_to_built_rate_pct"]], width="stretch", hide_index=True, alt="Expressway buffer ring statistics")
@@ -117,10 +118,10 @@ with tab_f:
         fc1, fc2 = st.columns(2, gap="medium")
         with fc1:
             fig = go.Figure(go.Scatter(x=sub["year"], y=sub["n_patches"], mode="lines+markers", line=dict(color=THEME_EMERALD, width=2.4)))
-            apply_dark_layout(fig, title=f"{f_cls} — patch count (8-conn., 100 m)", height=310, yaxis_title="Patches")
+            apply_light_layout(fig, title=f"{f_cls} — patch count (8-conn., 100 m)", height=310, yaxis_title="Patches")
             st.plotly_chart(fig, width="stretch")
         with fc2:
             fig2 = go.Figure(go.Scatter(x=sub["year"], y=sub["edge_density_m_per_ha"], mode="lines+markers", line=dict(color=THEME_SKY, width=2.4)))
-            apply_dark_layout(fig2, title=f"{f_cls} — edge density (m/ha)", height=310, yaxis_title="m/ha")
+            apply_light_layout(fig2, title=f"{f_cls} — edge density (m/ha)", height=310, yaxis_title="m/ha")
             st.plotly_chart(fig2, width="stretch")
         st.dataframe(sub, width="stretch", hide_index=True, alt="Fragmentation metrics table")

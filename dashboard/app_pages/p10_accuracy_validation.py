@@ -5,7 +5,7 @@ import plotly.express as px
 import plotly.graph_objects as go
 import streamlit as st
 
-from utils.charts import apply_dark_layout
+from utils.charts import apply_light_layout
 from utils.config import THEME_AMBER, THEME_EMERALD, THEME_ROSE, THEME_SKY
 from utils.data_loader import load_csv
 
@@ -54,7 +54,7 @@ with tab1:
             m_df = cm21.set_index(cm21.columns[0])
             m_df.index.name = "Reference"
             fig = px.imshow(m_df, text_auto=True, color_continuous_scale="Tealgrn", aspect="auto")
-            apply_dark_layout(fig, height=340)
+            apply_light_layout(fig, height=340)
             st.plotly_chart(fig, width="stretch")
     with c2:
         st.subheader("2020 cross-year transfer val (sklearn)")
@@ -62,7 +62,7 @@ with tab1:
             m_df2 = cm20.set_index(cm20.columns[0])
             m_df2.index.name = "Reference"
             fig2 = px.imshow(m_df2, text_auto=True, color_continuous_scale="YlOrRd", aspect="auto")
-            apply_dark_layout(fig2, height=340)
+            apply_light_layout(fig2, height=340)
             st.plotly_chart(fig2, width="stretch")
 
     if not val_sum.empty:
@@ -78,17 +78,17 @@ with tab2:
         st.subheader("Temporal covariate drift (KS vs 2021)")
         if not drift.empty:
             colors = [THEME_ROSE if float(v) > 0.2 else (THEME_AMBER if float(v) > 0.1 else THEME_EMERALD) for v in drift["drift_ks_vs_2021"]]
-            fig = go.Figure(go.Bar(x=drift["year"], y=drift["drift_ks_vs_2021"], marker_color=colors, text=[f"{v:.3f}" for v in drift["drift_ks_vs_2021"]], textposition="outside"))
-            fig.add_hline(y=0.20, line_dash="dot", line_color=THEME_ROSE, annotation_text="High drift (0.20)")
-            apply_dark_layout(fig, height=340, yaxis_title="KS statistic vs 2021")
+            fig = go.Figure(go.Bar(x=drift["year"], y=drift["drift_ks_vs_2021"], marker_color=colors, text=[f"{v:.3f}" for v in drift["drift_ks_vs_2021"]], textposition="outside", textfont=dict(color="#0F172A", size=11)))
+            fig.add_hline(y=0.20, line_dash="dot", line_color=THEME_ROSE, annotation_text="High drift (0.20)", annotation_font_color="#BE123C")
+            apply_light_layout(fig, height=340, yaxis_title="KS statistic vs 2021")
             fig.update_yaxes(range=[0, 0.58])
             st.plotly_chart(fig, width="stretch")
     with d2:
         st.subheader("Validation block reliability tiers (n=62)")
         if not blk.empty:
             vc = blk["reliability_tier"].value_counts()
-            fig2 = go.Figure(go.Bar(x=vc.index.tolist(), y=vc.values.tolist(), marker_color=[THEME_EMERALD, THEME_AMBER, THEME_ROSE], text=vc.values.tolist(), textposition="outside"))
-            apply_dark_layout(fig2, height=340, yaxis_title="Spatial blocks (5×5 km)")
+            fig2 = go.Figure(go.Bar(x=vc.index.tolist(), y=vc.values.tolist(), marker_color=[THEME_EMERALD, THEME_AMBER, THEME_ROSE], text=vc.values.tolist(), textposition="outside", textfont=dict(color="#0F172A", size=11)))
+            apply_light_layout(fig2, height=340, yaxis_title="Spatial blocks (5×5 km)")
             st.plotly_chart(fig2, width="stretch")
     st.caption("Calibration metrics (Phase 5): 2021 ECE = `0.0378`, Brier = `0.0840`; 2020 ECE = `0.0403`, Brier = `0.1345`.")
 
@@ -104,7 +104,7 @@ with tab3:
         fig = go.Figure()
         fig.add_trace(go.Bar(x=sub["model"], y=sub["figure_of_merit_pct"], name="FoM (%)", marker_color=THEME_EMERALD))
         fig.add_trace(go.Bar(x=sub["model"], y=sub["new_built_fom_pct"], name="NewBuilt FoM (%)", marker_color=THEME_AMBER))
-        apply_dark_layout(fig, title=f"Change allocation skill — {win}", barmode="group", height=340, yaxis_title="%")
+        apply_light_layout(fig, title=f"Change allocation skill — {win}", barmode="group", height=340, yaxis_title="%")
         st.plotly_chart(fig, width="stretch")
         st.dataframe(hc, width="stretch", hide_index=True, alt="Multi-window hindcast summary")
 

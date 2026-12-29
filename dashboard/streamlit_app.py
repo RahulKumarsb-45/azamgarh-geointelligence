@@ -1,5 +1,5 @@
 """
-AZAMGARH GEOINTELLIGENCE — Main Streamlit Entry Point (12-Page SaaS Dashboard).
+AZAMGARH GEOINTELLIGENCE — Main Streamlit Entry Point (12-Page Light-Mode SaaS Dashboard).
 Run from project root:
     streamlit run dashboard/streamlit_app.py
 """
@@ -19,6 +19,118 @@ st.set_page_config(
     page_icon=":material/public:",
     layout="wide",
     initial_sidebar_state="expanded",
+)
+
+# Targeted light-mode polish (complements locked light .streamlit/config.toml)
+st.html(
+    """
+    <style>
+      /* App surfaces & typography */
+      [data-testid="stAppViewContainer"] {
+        background-color: #F8FAFC;
+        color: #0F172A;
+      }
+      [data-testid="stHeader"] {
+        background-color: rgba(248, 250, 252, 0.92);
+        backdrop-filter: blur(8px);
+        border-bottom: 1px solid #E2E8F0;
+      }
+      [data-testid="stSidebar"] {
+        background-color: #FFFFFF;
+        border-right: 1px solid #E2E8F0;
+      }
+      [data-testid="stCaptionContainer"], .stCaption {
+        color: #64748B !important;
+      }
+      h1, h2, h3, h4 {
+        color: #0F172A;
+        letter-spacing: -0.015em;
+      }
+      hr {
+        border-color: #E2E8F0 !important;
+      }
+
+      /* Bordered containers & KPI cards (Streamlit 1.66 uses .st-key-* / [data-testid="stVerticalBlock"]) */
+      [data-testid="stMetric"] {
+        padding: 2px 0;
+      }
+      [data-testid="stMetricLabel"] {
+        color: #64748B !important;
+        font-weight: 500;
+      }
+      [data-testid="stMetricValue"] {
+        color: #0F172A !important;
+      }
+
+      /* Sidebar navigation active & hover styling */
+      [data-testid="stSidebarNavLink"] {
+        border-radius: 8px;
+        transition: background-color 0.15s ease, color 0.15s ease;
+      }
+      [data-testid="stSidebarNavLink"]:hover {
+        background-color: #F1F5F9;
+        color: #0F172A;
+      }
+      [data-testid="stSidebarNavLink"][aria-current="page"] {
+        background-color: rgba(13, 148, 136, 0.10) !important;
+        color: #0F766E !important;
+        font-weight: 600 !important;
+        border-left: 3px solid #0D9488;
+      }
+      [data-testid="stSidebarNavLink"][aria-current="page"] span {
+        color: #0F766E !important;
+      }
+      [data-testid="stSidebarNavSeparator"] {
+        border-color: #E2E8F0;
+      }
+
+      /* Plotly charts & Folium maps framed cleanly as light cards */
+      [data-testid="stPlotlyChart"] > div {
+        background-color: #FFFFFF;
+        border: 1px solid #E2E8F0;
+        border-radius: 10px;
+        padding: 4px;
+        box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+      }
+      iframe[title="streamlit_folium.st_folium"] {
+        border: 1px solid #E2E8F0;
+        border-radius: 10px;
+        box-shadow: 0 1px 3px rgba(15, 23, 42, 0.05);
+        background-color: #FFFFFF;
+      }
+
+      /* Dataframes, tabs, expanders, tooltips */
+      [data-testid="stDataFrame"] {
+        border: 1px solid #E2E8F0;
+        border-radius: 10px;
+        overflow: hidden;
+        background-color: #FFFFFF;
+      }
+      [data-testid="stExpander"] {
+        background-color: #FFFFFF;
+        border: 1px solid #E2E8F0;
+        border-radius: 10px;
+      }
+      [data-baseweb="tab-highlight"] {
+        background-color: #0D9488 !important;
+      }
+      [data-baseweb="tab"][aria-selected="true"] {
+        color: #0F766E !important;
+        font-weight: 600 !important;
+      }
+      [data-baseweb="tooltip"] {
+        background-color: #FFFFFF !important;
+        color: #0F172A !important;
+        border: 1px solid #CBD5E1 !important;
+        box-shadow: 0 4px 12px rgba(15, 23, 42, 0.10) !important;
+      }
+      [data-testid="stCodeBlock"], code {
+        background-color: #F1F5F9 !important;
+        color: #0F766E !important;
+        border-color: #E2E8F0 !important;
+      }
+    </style>
+    """
 )
 
 # Register exactly 12 pages using modern st.navigation + st.Page API

@@ -22,7 +22,7 @@ for cid in CLASS_IDS:
         c1, c2 = st.columns([1.2, 3.0])
         c1.markdown(
             f"<span style='display:inline-block;width:12px;height:12px;border-radius:3px;"
-            f"background:{info['color']};margin-right:8px;'></span>**{cid}. {info['name']}** (`{info['color']}`)",
+            f"background:{info['color']};border:1px solid rgba(15,23,42,0.18);margin-right:8px;'></span>**{cid}. {info['name']}** (`{info['color']}`)",
             unsafe_allow_html=True,
         )
         c2.markdown(str(info["desc"]))

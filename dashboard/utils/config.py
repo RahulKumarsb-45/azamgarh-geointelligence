@@ -61,17 +61,21 @@ CLASS_IDS = [1, 2, 3, 4, 5]
 CLASS_NAMES = [str(LULC_CLASSES[i]["name"]) for i in CLASS_IDS]
 CLASS_COLOR_MAP = {str(LULC_CLASSES[i]["name"]): str(LULC_CLASSES[i]["color"]) for i in CLASS_IDS}
 
-# Dark-navy SaaS UI theme tokens (match .streamlit/config.toml)
-THEME_BG = "#0B1120"
-THEME_PANEL = "#151F32"
-THEME_GRID = "#26334D"
-THEME_TEXT = "#E2E8F0"
-THEME_MUTED = "#94A3B8"
-THEME_EMERALD = "#10B981"
-THEME_TEAL = "#14B8A6"
-THEME_AMBER = "#F59E0B"
-THEME_ROSE = "#F43F5E"
-THEME_SKY = "#38BDF8"
+# Light-mode modern SaaS UI theme tokens (match .streamlit/config.toml)
+THEME_BG = "#F8FAFC"
+THEME_SIDEBAR = "#FFFFFF"
+THEME_PANEL = "#FFFFFF"
+THEME_SUBTLE = "#F1F5F9"
+THEME_GRID = "#E2E8F0"
+THEME_BORDER = "#E2E8F0"
+THEME_TEXT = "#0F172A"
+THEME_MUTED = "#64748B"
+THEME_ACCENT = "#0D9488"
+THEME_EMERALD = "#0D9488"
+THEME_TEAL = "#0F766E"
+THEME_AMBER = "#D97706"
+THEME_ROSE = "#E11D48"
+THEME_SKY = "#0284C7"
 
 # Verified project metadata & key constants
 CUTOFF_2026_UTC = "2026-12-23 UTC"

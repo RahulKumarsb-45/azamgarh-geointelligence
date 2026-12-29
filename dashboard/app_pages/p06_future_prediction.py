@@ -6,7 +6,7 @@ import plotly.graph_objects as go
 import streamlit as st
 from streamlit_folium import st_folium
 
-from utils.charts import apply_dark_layout
+from utils.charts import apply_light_layout
 from utils.config import CLASS_IDS, FUTURE_YEARS, LULC_CLASSES, SCENARIOS, THEME_AMBER, THEME_EMERALD, THEME_ROSE, THEME_SKY
 from utils.data_loader import load_continuous_overlay_png, load_csv, load_lulc_overlay_png
 from utils.maps import add_boundary_and_expressways, add_raster_overlay, create_base_map, render_lulc_legend
@@ -60,7 +60,7 @@ with scol:
             with st.container(border=True):
                 st.markdown(
                     f"<span style='display:inline-block;width:10px;height:10px;border-radius:3px;"
-                    f"background:{info['color']};margin-right:6px;'></span>"
+                    f"background:{info['color']};border:1px solid rgba(15,23,42,0.18);margin-right:6px;'></span>"
                     f"**{info['short']}:** `{float(r['predicted_100m_km2']):,.1f} km²` (`{float(r['delta_vs_2026_km2']):+.1f}` vs 2026\\*)",
                     unsafe_allow_html=True,
                 )
@@ -75,7 +75,7 @@ with g1:
         for sc, clr in [("BAU", THEME_EMERALD), ("Development", THEME_ROSE), ("Conservation", THEME_SKY)]:
             s = u_df[u_df["scenario"] == sc]
             fig.add_trace(go.Scatter(x=s["year"], y=s["mean_ensemble_entropy"], mode="lines+markers", name=sc, line=dict(color=clr, width=2.4)))
-        apply_dark_layout(fig, height=330, yaxis_title="Mean normalized entropy (H)", xaxis_title="Forecast year")
+        apply_light_layout(fig, height=330, yaxis_title="Mean normalized entropy (H)", xaxis_title="Forecast year")
         st.plotly_chart(fig, width="stretch")
 
 with g2:
@@ -86,7 +86,7 @@ with g2:
         for sc, clr in [("BAU", THEME_EMERALD), ("Development", THEME_ROSE), ("Conservation", THEME_SKY)]:
             r = t_df[t_df["scenario"] == sc].iloc[0]
             fig2.add_trace(go.Bar(x=[m[1] for m in mets], y=[float(r[m[0]]) for m in mets], name=sc, marker_color=clr))
-        apply_dark_layout(fig2, barmode="group", height=330, yaxis_title="Δ km² vs 2026*")
+        apply_light_layout(fig2, barmode="group", height=330, yaxis_title="Δ km² vs 2026*")
         st.plotly_chart(fig2, width="stretch")
 
 st.caption("Consistent `100 m` aligned modeling domain (`4,240.97 km²`). Ensemble measures stochastic allocation + `±12%/yr` rate jitter only; epistemic uncertainty is substantially wider.")

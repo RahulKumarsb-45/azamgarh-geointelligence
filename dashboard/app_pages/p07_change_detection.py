@@ -7,7 +7,7 @@ import plotly.graph_objects as go
 import streamlit as st
 from streamlit_folium import st_folium
 
-from utils.charts import apply_dark_layout
+from utils.charts import apply_light_layout
 from utils.config import LULC_CLASSES, THEME_EMERALD, THEME_ROSE, THEME_SKY
 from utils.data_loader import load_csv, load_lulc_overlay_png
 from utils.maps import add_boundary_and_expressways, add_raster_overlay, create_base_map, render_lulc_legend
@@ -65,7 +65,7 @@ with c1:
         fig.add_trace(go.Bar(x=gls["class_name"], y=gls["gain_km2"], name="Gross Gain", marker_color=THEME_EMERALD))
         fig.add_trace(go.Bar(x=gls["class_name"], y=-gls["loss_km2"], name="Gross Loss", marker_color=THEME_ROSE))
         fig.add_trace(go.Scatter(x=gls["class_name"], y=gls["net_change_km2"], name="Net Δ", mode="markers+lines", marker=dict(size=9, color=THEME_SKY)))
-        apply_dark_layout(fig, barmode="relative", height=360, yaxis_title="Area (km²)")
+        apply_light_layout(fig, barmode="relative", height=360, yaxis_title="Area (km²)")
         st.plotly_chart(fig, width="stretch")
 
 with c2:
@@ -73,7 +73,7 @@ with c2:
     if not tm.empty:
         tm_idx = tm.set_index(tm.columns[0])
         fig_hm = px.imshow(tm_idx, text_auto=".1f", color_continuous_scale="YlGnBu", aspect="auto")
-        apply_dark_layout(fig_hm, height=360)
+        apply_light_layout(fig_hm, height=360)
         st.plotly_chart(fig_hm, width="stretch")
 
 st.info(

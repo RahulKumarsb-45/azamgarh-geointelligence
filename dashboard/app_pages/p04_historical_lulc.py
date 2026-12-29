@@ -6,7 +6,7 @@ import plotly.graph_objects as go
 import streamlit as st
 from streamlit_folium import st_folium
 
-from utils.charts import apply_dark_layout
+from utils.charts import apply_light_layout
 from utils.config import CLASS_IDS, HISTORICAL_YEARS, LULC_CLASSES, THEME_AMBER
 from utils.data_loader import load_csv, load_lulc_overlay_png
 from utils.maps import add_boundary_and_expressways, add_raster_overlay, create_base_map, render_lulc_legend
@@ -77,7 +77,7 @@ with stat_c:
                     hovertemplate="<b>%{label}</b><br>%{value:,.2f} km² (%{percent})<extra></extra>",
                 )
             )
-            apply_dark_layout(fig_pie, height=270, margin=dict(l=18, r=18, t=18, b=18))
+            apply_light_layout(fig_pie, height=270, margin=dict(l=18, r=18, t=18, b=18))
             st.plotly_chart(fig_pie, width="stretch")
             for cid, v in zip(CLASS_IDS, vals):
                 st.markdown(f"- **{LULC_CLASSES[cid]['name']}:** `{v:,.2f} km²` (`{v/tot*100:.2f}%`)")
@@ -98,6 +98,6 @@ if not filt_df.empty:
                 marker_color=str(info["color"]),
             )
         )
-    apply_dark_layout(fig, barmode="stack", height=360, yaxis_title="Area (km²)", xaxis_title="Year")
+    apply_light_layout(fig, barmode="stack", height=360, yaxis_title="Area (km²)", xaxis_title="Year")
     st.plotly_chart(fig, width="stretch")
     st.dataframe(h_df, width="stretch", hide_index=True, alt="Historical LULC area table 2019-2025")

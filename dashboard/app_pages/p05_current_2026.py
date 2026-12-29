@@ -6,7 +6,7 @@ import plotly.graph_objects as go
 import streamlit as st
 from streamlit_folium import st_folium
 
-from utils.charts import apply_dark_layout
+from utils.charts import apply_light_layout
 from utils.config import CLASS_IDS, CUTOFF_2026_UTC, LULC_CLASSES, THEME_AMBER
 from utils.data_loader import load_continuous_overlay_png, load_csv, load_lulc_overlay_png
 from utils.maps import add_boundary_and_expressways, add_raster_overlay, create_base_map, render_lulc_legend
@@ -70,8 +70,8 @@ with col_s:
         names = [str(LULC_CLASSES[c]["short"]) for c in CLASS_IDS]
         vals = [float(r26[str(LULC_CLASSES[c]["name"])]) for c in CLASS_IDS]
         cols = [str(LULC_CLASSES[c]["color"]) for c in CLASS_IDS]
-        fig = go.Figure(go.Bar(x=names, y=vals, marker_color=cols, text=[f"{v:.1f}" for v in vals], textposition="outside"))
-        apply_dark_layout(fig, height=280, yaxis_title="Area (km²)")
+        fig = go.Figure(go.Bar(x=names, y=vals, marker_color=cols, text=[f"{v:.1f}" for v in vals], textposition="outside", textfont=dict(color="#0F172A", size=11)))
+        apply_light_layout(fig, height=280, yaxis_title="Area (km²)")
         fig.update_yaxes(range=[0, max(vals) * 1.18])
         st.plotly_chart(fig, width="stretch")
 
