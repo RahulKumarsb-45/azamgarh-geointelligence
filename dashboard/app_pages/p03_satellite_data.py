@@ -8,6 +8,7 @@ import streamlit as st
 from utils.charts import apply_light_layout
 from utils.config import CUTOFF_2026_UTC, THEME_AMBER, THEME_EMERALD, THEME_SKY, THEME_TEAL
 from utils.data_loader import load_csv
+from utils.visual_diagrams import render_data_source_flowchart, render_spectral_indices_diagram
 
 st.caption("`COPERNICUS/S2_SR_HARMONIZED` + `GOOGLE/CLOUD_SCORE_PLUS/V1/S2_HARMONIZED` (`cs_cdf ≥ 0.60`) · Tiles `44RPP, 44RPQ, 44RQP, 44RQQ`")
 
@@ -30,6 +31,14 @@ with k3:
 with k4:
     with st.container(border=True):
         st.metric("2026* cutoff", "2026-12-23", delta="Partial-year (UTC)", delta_color="off")
+
+st.divider()
+st.subheader("How satellite data flows into our maps")
+render_data_source_flowchart()
+
+st.subheader("Simple visual guide to the 5 spectral indices (light clues)")
+st.caption("Satellites see invisible light too. These 5 simple formulas turn light into clues for crops, trees, water, buildings and bare soil.")
+render_spectral_indices_diagram()
 
 st.divider()
 

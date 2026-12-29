@@ -4,8 +4,13 @@ from __future__ import annotations
 import streamlit as st
 
 from utils.data_loader import load_csv, load_markdown
+from utils.visual_diagrams import render_data_source_flowchart
 
 st.caption("22 verified Azamgarh-specific references (12 user-provided + 10 newly discovered), strictly categorized A–F with zero fabricated metadata")
+
+st.subheader("How our datasets work together")
+render_data_source_flowchart()
+st.divider()
 
 refs = load_csv("research/references.csv")
 
