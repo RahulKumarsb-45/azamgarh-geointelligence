@@ -143,6 +143,7 @@ pages = {
     "LULC Mapping & Forecast": [
         st.Page("app_pages/p04_historical_lulc.py", title="Historical LULC (2019–2025)", icon=":material/history:"),
         st.Page("app_pages/p05_current_2026.py", title="Current LULC 2026", icon=":material/schedule:"),
+        st.Page("app_pages/p13_yearwise_comparison.py", title="Year-wise comparison", icon=":material/compare_arrows:"),
         st.Page("app_pages/p06_future_prediction.py", title="Future prediction (2027–2030)", icon=":material/trending_up:"),
         st.Page("app_pages/p07_change_detection.py", title="Change detection", icon=":material/compare:"),
     ],
