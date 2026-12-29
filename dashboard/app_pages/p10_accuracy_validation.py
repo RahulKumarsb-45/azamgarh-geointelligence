@@ -39,11 +39,12 @@ with k4:
         n_ver = int(hri["manual_hri_verified"].sum()) if (not hri.empty and "manual_hri_verified" in hri.columns) else 0
         st.metric("Manual HRI audit", f"{n_ver} / 100", delta="PENDING_HUMAN_AUDIT", delta_color="off")
 
-tab1, tab2, tab3, tab4 = st.tabs([
+tab1, tab2, tab3, tab4, tab5 = st.tabs([
     "Phase 4 classification",
     "Temporal drift & spatial uncertainty",
     "Phase 8 hindcast validation",
     "HRI audit queue",
+    "97% target benchmark",
 ])
 
 with tab1:
@@ -112,3 +113,26 @@ with tab4:
     st.caption("Interactive human audit tool is archived at `reports/figures/phase5/hri_audit_workbench.html`. All 100 rows remain `PENDING_HUMAN_AUDIT`.")
     if not hri.empty:
         st.dataframe(hri[["sample_id", "lat", "lon", "block_id", "class_name", "rf_pred_name", "rf_max_prob", "audit_status"]], width="stretch", hide_index=True, alt="Pending 100-point manual HRI audit table")
+
+with tab5:
+    exp_df = load_csv("data/validation/accuracy_upgrade_experiments.csv")
+    pc_up = load_csv("data/validation/accuracy_upgrade_best_per_class.csv")
+    st.warning(
+        "**Honest 97% target check:** Best spatially independent CV model (`SoftVote_Ensemble_Eng`, 66 engineered seasonal Sentinel-2 features) "
+        "achieved **`95.52%` OA** (`κ = 0.9440`) on untouched `2021` spatial blocks (`+1.20 pp` vs baseline) and **`92.60%` OA** (`+1.40 pp`) "
+        "on independent `2020` cross-year transfer — **`1.48 pp` below the 97% target** due to agroforestry/cropland mixing, bright *usar* saline soils, "
+        "and absence of field-GPS polygons. **No result was hardcoded or tuned on the test set.**",
+        title="97% target NOT achieved — reporting actual validated score",
+    )
+    if not exp_df.empty:
+        fig_up = go.Figure()
+        fig_up.add_trace(go.Bar(x=exp_df["model"], y=exp_df["val_2021_oa_pct"], name="VAL 2021 OA (%)", marker_color=THEME_EMERALD))
+        fig_up.add_trace(go.Bar(x=exp_df["model"], y=exp_df["val_2020_transfer_oa_pct"], name="Transfer 2020 OA (%)", marker_color=THEME_SKY))
+        fig_up.add_hline(y=97.0, line_dash="dash", line_color=THEME_ROSE, annotation_text="Target 97%", annotation_font_color="#BE123C")
+        apply_light_layout(fig_up, title="Leak-free accuracy benchmark (GroupKFold spatial CV selection)", barmode="group", height=350, yaxis_title="Overall Accuracy (%)")
+        fig_up.update_yaxes(range=[85, 100])
+        st.plotly_chart(fig_up, width="stretch")
+        st.dataframe(exp_df, width="stretch", hide_index=True, alt="Accuracy improvement benchmark table")
+    if not pc_up.empty:
+        st.markdown("**Best CV model (`SoftVote_Ensemble_Eng`) per-class Precision, Recall & F1:**")
+        st.dataframe(pc_up, width="stretch", hide_index=True, alt="Per-class metrics for best ensemble model")

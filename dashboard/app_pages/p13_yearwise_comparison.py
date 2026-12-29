@@ -34,6 +34,7 @@ from utils.config import (
 )
 from utils.data_loader import load_csv
 from utils.maps import add_boundary_and_expressways, add_raster_overlay, create_base_map, render_lulc_legend
+from utils.visual_diagrams import render_demo_transition_concept
 
 st.caption(
     "Pixel-by-pixel comparison of actual observed LULC maps (`2019–2026*`), "
@@ -488,6 +489,9 @@ with mc_right:
         )
 
 st.divider()
+with st.expander("How does pixel-by-pixel change tracking work? (Illustrative Demo — Not Actual Satellite Data)", on_change="rerun"):
+    render_demo_transition_concept()
+
 st.caption(
     ":material/info: **Period separation guarantee:** Future exploratory predictions (`2027–2030`) are intentionally excluded "
     "from this observed comparison engine. View `BAU`, `Development`, and `Conservation` scenarios separately on the "
