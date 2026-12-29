@@ -1,0 +1,6 @@
+,Pred_1_Agriculture / Cropland,Pred_2_Vegetation,Pred_3_Water Bodies,Pred_4_Built-up Areas,Pred_5_Barren / Open Land
+Ref_1_Agriculture / Cropland,238,8,1,2,1
+Ref_2_Vegetation,9,234,0,7,0
+Ref_3_Water Bodies,0,1,244,0,5
+Ref_4_Built-up Areas,5,7,0,236,2
+Ref_5_Barren / Open Land,1,0,5,2,242

@@ -1,0 +1,8 @@
+model,feature_set,n_features,spatial_cv_oa_mean_pct,spatial_cv_oa_std_pct,spatial_cv_macro_f1_mean,val_2021_oa_pct,val_2021_macro_f1,val_2021_kappa,val_2020_transfer_oa_pct,val_2020_transfer_macro_f1,val_2020_transfer_kappa
+SoftVote_Ensemble_Eng,eng_66,66,94.72,0.83,0.947,95.52,0.9552,0.944,92.6,0.9256,0.9075
+ExtraTrees_600_Eng,eng_66,66,94.48,0.94,0.9446,95.12,0.9512,0.939,91.0,0.9094,0.8875
+SVM_RBF_Eng,eng_66,66,94.44,0.9,0.9442,95.52,0.9553,0.944,92.5,0.9244,0.9062
+HistGradBoost_Eng,eng_66,66,94.36,0.89,0.9435,95.12,0.9513,0.939,92.5,0.9246,0.9062
+MLP_128x64_Eng,eng_66,66,94.36,1.17,0.9435,94.24,0.9424,0.928,92.0,0.9195,0.9
+RF_Tuned_600_Eng,eng_66,66,94.08,1.31,0.9408,94.72,0.9472,0.934,91.3,0.9123,0.8912
+RF_Baseline_300,base_35,35,93.88,1.18,0.9386,94.32,0.9432,0.929,91.2,0.911,0.89

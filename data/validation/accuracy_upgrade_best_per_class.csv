@@ -1,0 +1,11 @@
+model,evaluation,class_id,class_name,support,precision_pct,recall_pct,f1_score
+SoftVote_Ensemble_Eng,2021_val,1,Agriculture / Cropland,250,94.07,95.2,0.9463
+SoftVote_Ensemble_Eng,2021_val,2,Vegetation,250,93.6,93.6,0.936
+SoftVote_Ensemble_Eng,2021_val,3,Water Bodies,250,97.6,97.6,0.976
+SoftVote_Ensemble_Eng,2021_val,4,Built-up Areas,250,95.55,94.4,0.9497
+SoftVote_Ensemble_Eng,2021_val,5,Barren / Open Land,250,96.8,96.8,0.968
+SoftVote_Ensemble_Eng,2020_transfer,1,Agriculture / Cropland,200,88.43,95.5,0.9183
+SoftVote_Ensemble_Eng,2020_transfer,2,Vegetation,200,93.81,98.5,0.961
+SoftVote_Ensemble_Eng,2020_transfer,3,Water Bodies,200,97.45,95.5,0.9646
+SoftVote_Ensemble_Eng,2020_transfer,4,Built-up Areas,200,93.12,88.0,0.9049
+SoftVote_Ensemble_Eng,2020_transfer,5,Barren / Open Land,200,90.48,85.5,0.8792
